@@ -20,11 +20,20 @@ class BoidsStep(NamedTuple):
     preclip: torch.Tensor
 
 
+def neighbours(positions):
+    """Which agents are within ``RADIUS`` of each other, without self loops; symmetric."""
+    # Above 25 points cdist defaults to matrix products, whose rounding is asymmetric: a pair one
+    # radius apart could then be linked one way only, which devices cannot run.
+    detached = positions.detach()
+    distance = torch.cdist(detached, detached, compute_mode="donot_use_mm_for_euclid_dist")
+    adjacency = distance < RADIUS
+    adjacency.fill_diagonal_(False)
+    return adjacency
+
+
 def radius_edges(positions):
     """Directed radius graph, without self loops (including coincident neighbours)."""
-    adjacency = torch.cdist(positions.detach(), positions.detach()) < RADIUS
-    adjacency.fill_diagonal_(False)
-    return adjacency.nonzero().T.contiguous()
+    return neighbours(positions).nonzero().T.contiguous()
 
 
 def integrate(positions, velocities, acceleration):
@@ -37,8 +46,7 @@ def integrate(positions, velocities, acceleration):
 
 def dense_step(positions, velocities, weights=TEACHER):
     """Independent oracle, also usable in float64 for numerical diagnostics."""
-    adjacency = torch.cdist(positions.detach(), positions.detach()) < RADIUS
-    adjacency.fill_diagonal_(False)
+    adjacency = neighbours(positions)
     degree = adjacency.sum(-1).clamp_min(1).unsqueeze(-1)
     matrix = adjacency.to(positions.dtype)
     alignment = matrix @ velocities / degree - velocities

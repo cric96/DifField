@@ -1,5 +1,6 @@
 """Scientific and numerical invariants of the Boids learning comparison."""
 
+import math
 from dataclasses import fields
 from pathlib import Path
 
@@ -15,6 +16,7 @@ from examples.seams.boids.campaign import (
     traces,
 )
 from examples.seams.boids.dynamics import (
+    RADIUS,
     TEACHER,
     Boids,
     dense_step,
@@ -79,6 +81,18 @@ def test_dense_dsl_step_including_isolation_coincidence_and_bounce(positions, ve
         actual = model.step(p, v, radius_edges(p))
     for a, b in zip(actual, expected, strict=True):
         torch.testing.assert_close(a, b, atol=1e-6, rtol=1e-5)
+
+
+def test_radius_edges_are_symmetric_when_a_pair_sits_on_the_radius():
+    # With more than 25 agents cdist switches to matrix products, which round asymmetrically.
+    generator = torch.Generator().manual_seed(23)
+    positions = torch.rand(32, 2, generator=generator)
+    angle = float(torch.rand(1, generator=generator)) * 2 * math.pi
+    positions[1] = positions[0] + RADIUS * torch.tensor([math.cos(angle), math.sin(angle)])
+
+    links = set(map(tuple, radius_edges(positions).T.tolist()))
+
+    assert all((target, source) in links for source, target in links)
 
 
 def test_three_weight_checkpoint_stays_compatible():
