@@ -42,7 +42,7 @@ from ..shared.plotting.style import (
     apply_paper_style,
 )
 from .boids.devices import sync_async_rmse
-from .boids.dynamics import FIXED, TEACHER
+from .boids.dynamics import TEACHER
 from .boids.learning import (
     TRACES,
     combine,
@@ -341,6 +341,11 @@ def sync_deviations(boids, scr_root, size=64, scenario="static"):
     return result
 
 
+def initial_weights(seed):
+    """The weights that the three-weight program of a seed starts from."""
+    return make_model("parametric", seed).log_weights.exp().tolist()
+
+
 def boids_validation(boids, variant, validation):
     """Validation loss every few updates of each seed, from update 0, and the selected update."""
     runs = []
@@ -354,8 +359,8 @@ def boids_validation(boids, variant, validation):
             if h["validation_loss"] is not None
         ]
         weights = None
-        if variant == "parametric":  # the program starts from the fixed weights
-            weights = [FIXED] + [h["weights"] for h in job["history"]]
+        if variant == "parametric":  # the history starts after the first update
+            weights = [initial_weights(job["seed"])] + [h["weights"] for h in job["history"]]
         runs.append({"points": points, "selected": job["selected_update"], "weights": weights})
     return runs
 
@@ -395,7 +400,7 @@ def boids_row(axes, boids, *, episode=0, seed=0, gnn="gnn64", zoom=200):
                    linewidths=0.4, zorder=3)  # fmt: skip
         losses[variant] = float(np.median(curves[:, -1]))
         if variant == "parametric":
-            initial, weight_runs = float(curves[0, 0]), runs
+            initial, weight_runs = float(np.median(curves[:, 0])), runs
     colour, linestyle, _ = STYLE["initial"]
     ax.axhline(initial, color=colour, linestyle=linestyle, linewidth=0.9, zorder=1)
     plateau = np.median([losses["gnn32"], losses["gnn64"]])
@@ -415,10 +420,12 @@ def boids_row(axes, boids, *, episode=0, seed=0, gnn="gnn64", zoom=200):
     ax.set_title(panel("a", "one-step loss"), loc="left", pad=2)
 
     ax = axes[1]
+    ratios = np.array([run["weights"] for run in weight_runs]) / np.array(TEACHER)
+    updates = np.arange(ratios.shape[1])
     for j, colour in enumerate((AQUA, VIOLET, YELLOW)):
-        for run in weight_runs:
-            ax.plot(range(len(run["weights"])), [w[j] / TEACHER[j] for w in run["weights"]],
-                    color=colour, linewidth=0.8, alpha=0.7)  # fmt: skip
+        ax.fill_between(updates, ratios[:, :, j].min(0), ratios[:, :, j].max(0), color=colour,
+                        alpha=0.25, linewidth=0)  # fmt: skip
+        ax.plot(updates, np.median(ratios[:, :, j], 0), color=colour, linewidth=0.9)
     ax.axhline(1, color=INK, linestyle="--", linewidth=0.8)
     ax.set(yscale="log", xlim=(0, zoom))
     ax.set_xlabel("update", labelpad=1.0)
@@ -438,7 +445,8 @@ def boids_row(axes, boids, *, episode=0, seed=0, gnn="gnn64", zoom=200):
     history = {h["update"]: h["weights"] for h in training["history"]}
     rounds, colours = len(test["target_pos"]), _get_identity_colors(len(test["positions"]))
     errors = {}
-    stages = (("untrained", FIXED), ("DifField", history[training["selected_update"]]))
+    stages = (("untrained", initial_weights(seed)),
+              ("DifField", history[training["selected_update"]]))  # fmt: skip
     for k, (label, weights) in enumerate(stages):
         model = make_model("parametric", seed)
         with torch.no_grad():
