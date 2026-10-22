@@ -9,7 +9,7 @@ from torch_geometric.nn import MessagePassing
 from ...shared.artifacts import json_write, read_json, tensor_write
 from ...shared.randomness import rng, seed_for
 from ...shared.training import fit, frozen
-from .dynamics import RADIUS, SPEED, Boids, dense_step, integrate, radius_edges
+from .dynamics import RADIUS, SPEED, TEACHER, Boids, dense_step, integrate, radius_edges
 
 # Historical RNG namespaces remain fixed to preserve initialization and minibatches.
 VARIANTS = ("parametric", "gnn32", "gnn64")
@@ -18,6 +18,10 @@ METHODS = ("oracle", "fixed", *VARIANTS)  # the teacher replay, its untrained pr
 REGIME = "observed"
 TUNING_SEED = 10001
 RATES = {"parametric": (0.01, 0.03, 0.1), "gnn": (0.0003, 0.001, 0.003)}
+# The three weights start at random within a factor of INITIAL_SPREAD of these multiples of the
+# teacher's, so that training must move every weight by about an order of magnitude.
+INITIAL_SCALE = (3.0, 0.1, 0.1)
+INITIAL_SPREAD = 2.0
 
 
 class InteractionNetwork(MessagePassing):
@@ -62,7 +66,8 @@ def make_model(variant, seed):
     with torch.random.fork_rng(devices=[]):
         torch.manual_seed(seed_for(seed, "boids-v2-model", variant))
         if variant == "parametric":
-            return Boids()
+            centre = torch.tensor(INITIAL_SCALE) * torch.tensor(TEACHER)
+            return Boids(centre * INITIAL_SPREAD ** (2 * torch.rand(3) - 1))
         if variant in ("gnn32", "gnn64"):
             return GraphBoids(int(variant[3:]))
     raise ValueError(f"Unknown Boids variant: {variant}")

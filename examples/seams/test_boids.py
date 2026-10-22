@@ -20,6 +20,7 @@ from examples.seams.boids.dynamics import (
     radius_edges,
 )
 from examples.seams.boids.learning import (
+    INITIAL_SCALE,
     METHODS,
     GraphBoids,
     ObservedBatch,
@@ -165,6 +166,17 @@ def test_parameter_recovery_with_observations_only():
         loss.backward()
         optimizer.step()
     torch.testing.assert_close(model.log_weights.exp(), torch.tensor(TEACHER), rtol=0.02, atol=0)
+
+
+def test_parametric_model_starts_at_random_weights_far_from_the_teacher():
+    centre = torch.tensor(INITIAL_SCALE) * torch.tensor(TEACHER)
+
+    starts = [make_model("parametric", seed).log_weights.exp().detach() for seed in range(10)]
+
+    for start in starts:
+        assert ((start / centre >= 0.5) & (start / centre <= 2)).all()
+    assert torch.equal(starts[0], make_model("parametric", 0).log_weights.exp().detach())
+    assert len({tuple(start.tolist()) for start in starts}) == len(starts)
 
 
 @pytest.mark.parametrize("variant", ["parametric", "gnn32"])

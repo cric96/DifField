@@ -52,9 +52,9 @@ def dense_step(positions, velocities, weights=TEACHER):
 
 
 class Boids(nn.Module):
-    def __init__(self):
+    def __init__(self, weights=FIXED):
         super().__init__()
-        self.log_weights = nn.Parameter(torch.tensor(FIXED).log())
+        self.log_weights = nn.Parameter(torch.as_tensor(weights, dtype=torch.float32).log())
 
     def acceleration(self, pos, velocity):
         """The original three-weight field program, within an aggregate round."""
