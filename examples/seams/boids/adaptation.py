@@ -24,8 +24,8 @@ from ...shared.metrics import (
 )
 from ...shared.randomness import rng
 from .. import SOURCES
-from .dynamics import RADIUS, SEPARATION, SPEED, Boids, dense_step, radius_edges, swarm
-from .learning import METHODS, TRACES, VARIANTS, load_model
+from .dynamics import RADIUS, SEPARATION, SPEED, dense_step, radius_edges, swarm
+from .learning import METHODS, TRACES, VARIANTS, load_model, make_model
 
 EVENTS = ("split", "crash", "join")
 CURVES = ("spread", "lcc", "speed", "polarization", "crowding", "nodes")
@@ -147,7 +147,8 @@ def episode_metrics(curves, config):
 
 def models(run, campaign):
     yield "oracle", None, None
-    yield "fixed", None, Boids()
+    for seed in campaign["seeds"]:
+        yield "fixed", seed, make_model("parametric", seed)
     for variant in VARIANTS:
         for seed in campaign["seeds"]:
             yield variant, seed, load_model(run, variant, seed)

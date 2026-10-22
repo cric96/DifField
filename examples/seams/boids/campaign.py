@@ -40,6 +40,7 @@ from .learning import (
     combine,
     free_rollout,
     job_path,
+    make_model,
     minibatch,
     objective,
     replay_path,
@@ -388,6 +389,11 @@ def evaluate_job(out, data, config, variant, seed, model, training, budget):
         json_write(path, row)
 
 
+def baselines(seed):
+    """The untrained program that a seed trains from, and the teacher replay, without a model."""
+    return (("fixed", make_model("parametric", seed)), ("oracle", None))
+
+
 def tune(out, config, train, validation, budget):
     """Learning rate of each variant, frozen on the tuning seed before any evaluation."""
     path = out / "tuning-frozen.json"
@@ -472,7 +478,7 @@ def _campaign(out, profile, seconds):
                         budget,
                     )
                     evaluate_job(out, data, config, variant, seed, model, result, budget)
-                for variant, model in (("fixed", Boids()), ("oracle", None)):
+                for variant, model in baselines(seed):
                     evaluate_job(out, data, config, variant, seed, model, {}, budget)
         with status_file(progress, stage="report"):
             if not report(out, data, config, budget):

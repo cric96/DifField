@@ -5,11 +5,11 @@ import json
 import pytest
 import torch
 
-from examples.seams.boids.adaptation import EVENTS, events, perturbed_rollout
+from examples.seams.boids.adaptation import EVENTS, events, models, perturbed_rollout
 from examples.seams.boids.adaptation import configuration as boids_configuration
 from examples.seams.boids.devices import batched_rollout, device_rollout
 from examples.seams.boids.dynamics import Boids, swarm, teacher
-from examples.seams.boids.learning import GraphBoids
+from examples.seams.boids.learning import GraphBoids, make_model
 from examples.seams.channel_adaptation import campaign, configuration, run_seed
 from examples.shared.artifacts import read_json
 
@@ -150,3 +150,14 @@ def test_device_summary_reports_panels_whose_runs_all_diverged(tmp_path):
     json.dumps(summary, allow_nan=False)
     assert summary["parametric/async"]["lcc_final"] is None
     assert summary["parametric/sync"]["deviation_from_teacher_async"] is None
+
+
+def test_boids_adaptation_runs_the_untrained_program_of_every_seed(monkeypatch):
+    monkeypatch.setattr("examples.seams.boids.adaptation.load_model", lambda *args: None)
+
+    untrained = [(seed, model) for method, seed, model in models(None, {"seeds": [0, 1]})
+                 if method == "fixed"]  # fmt: skip
+
+    assert [seed for seed, _ in untrained] == [0, 1]
+    for seed, model in untrained:
+        torch.testing.assert_close(model.log_weights, make_model("parametric", seed).log_weights)

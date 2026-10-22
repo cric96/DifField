@@ -406,9 +406,9 @@ def report(out, data, config, budget, render=True):
         "",
         "Intervals use a crossed seed–episode bootstrap with 2,000 resamples. "
         "Differences between methods are computed before bootstrapping. Seeds vary initialization "
-        "and minibatches, using a shared training bank; copies of the fixed baseline are not "
-        "independent replicates. Incomplete panels have no confidence interval. Fixed retains three "
-        "coefficients but does not train them.",
+        "and minibatches, using a shared training bank; the fixed baseline of a seed is the "
+        "untrained program that seed starts from. Incomplete panels have no confidence interval. "
+        "Fixed retains three coefficients but does not train them.",
         "",
         "## Paired Comparisons",
         "",

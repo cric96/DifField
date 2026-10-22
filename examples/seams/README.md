@@ -379,6 +379,8 @@ library, including device-by-device equivalence. Boids lives in
 `examples/shared`: atomic artifacts and provenance, named random streams, the campaign
 harness (output lock, time budget, stage status, exit code 2 on an early stop), the
 resumable training loop, the network that runs a program device by device, and the
-statistics (paired bootstrap, recovery after events). The Boids dynamics and the weights
-in `best.pt` are those of the original experiment; its command line, its harness and the
-layout of `last.pt` now follow `examples/shared`.
+statistics (paired bootstrap, recovery after events). The Boids dynamics are those of the
+original experiment, but each seed of the three-weight program starts from random weights,
+within a factor of two of 3, 0.1 and 0.1 times the teacher's, and the untrained baseline of a
+seed is that starting program; its command line, its harness and the layout of `last.pt`
+now follow `examples/shared`.

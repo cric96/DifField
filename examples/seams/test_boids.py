@@ -7,6 +7,7 @@ import pytest
 import torch
 
 from examples.seams.boids.campaign import (
+    baselines,
     campaign,
     configuration,
     evaluate_job,
@@ -177,6 +178,15 @@ def test_parametric_model_starts_at_random_weights_far_from_the_teacher():
         assert ((start / centre >= 0.5) & (start / centre <= 2)).all()
     assert torch.equal(starts[0], make_model("parametric", 0).log_weights.exp().detach())
     assert len({tuple(start.tolist()) for start in starts}) == len(starts)
+
+
+def test_untrained_baseline_of_a_seed_is_the_program_its_training_starts_from():
+    for seed in (0, 1):
+        untrained = dict(baselines(seed))["fixed"]
+
+        torch.testing.assert_close(
+            untrained.log_weights, make_model("parametric", seed).log_weights
+        )
 
 
 @pytest.mark.parametrize("variant", ["parametric", "gnn32"])
