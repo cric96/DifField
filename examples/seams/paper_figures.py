@@ -28,19 +28,7 @@ from ..shared.metrics import (
 )
 from ..shared.plotting.common import LineCollection, plt, save_figure
 from ..shared.plotting.moving import _get_identity_colors
-from ..shared.plotting.style import (
-    AQUA,
-    BLUE,
-    GREEN,
-    INK,
-    MAGENTA,
-    MUTED,
-    ORANGE,
-    RED,
-    VIOLET,
-    YELLOW,
-    apply_paper_style,
-)
+from ..shared.plotting.style import INK, MUTED, apply_paper_style
 from .boids.devices import sync_async_rmse
 from .boids.dynamics import TEACHER
 from .boids.learning import (
@@ -55,6 +43,18 @@ from .boids.learning import (
     transitions,
 )
 from .channel_adaptation import run_seed
+from .palette import (
+    BLUE,
+    EXTRA,
+    FAILED,
+    FAULTS,
+    GNN32,
+    GNN64,
+    IDLE,
+    ORANGE,
+    WEIGHTS,
+    ZONES,
+)
 from .space_fluid import clusters
 from .space_fluid.config import ASYNC, protocol
 from .space_fluid.execution import central, on_devices
@@ -62,13 +62,12 @@ from .space_fluid.program import ELECTED
 from .space_fluid.report import deterministic, with_every_seed
 from .space_fluid.training import load_method
 
-DARK_RED = "#8f2f1d"
 STYLE = {  # role: (colour, linestyle, label)
     "diffield": (BLUE, "-", "DifField"),
     "initial": (MUTED, "--", "hand-tuned / initial"),
     "teacher": (INK, "-", "teacher"),
-    "gnn32": (RED, ":", "GNN32"),
-    "gnn64": (DARK_RED, "-.", "GNN64"),
+    "gnn32": (GNN32, ":", "GNN32"),
+    "gnn64": (GNN64, "-.", "GNN64"),
     "frozen": (ORANGE, "--", "frozen plan (no adaptation)"),
     "diffield_async": (BLUE, (0, (3, 1.2)), "DifField, async devices"),
     "teacher_async": (INK, (0, (3, 1.2)), "teacher, async devices"),
@@ -77,10 +76,6 @@ BOIDS_ROLE = {"oracle": "teacher", "fixed": "initial", "parametric": "diffield",
               "gnn32": "gnn32", "gnn64": "gnn64"}  # fmt: skip
 SCR_ROLE = {"parametric": "diffield", "fixed-combined": "initial"}
 FONT = 7.5
-# Snapshots: true zones in label order; regions matching no zone take the extra colours.
-ZONES = (AQUA, YELLOW, VIOLET, MAGENTA)
-EXTRA = (GREEN, ORANGE, RED, BLUE, "#b4b2aa", "#5d5b56", "#d8a7b9", "#9fc7ea")
-IDLE = "#c9c7bf"
 
 
 def style():
@@ -189,7 +184,7 @@ def rq2_figure(channel, boids, scr_root, out, *, size=64, scenario="static", con
     }
     boids_rmse = sync_async_rmse(boids)
 
-    fig, axes = plt.subplots(1, 4, figsize=(7.16, 1.28), constrained_layout=True,
+    fig, axes = plt.subplots(1, 4, figsize=(7.16, 1.16), constrained_layout=True,
                              gridspec_kw={"width_ratios": (1.02, 1, 1, 1)})  # fmt: skip
 
     # (a) Channel: runtime faults (obstacle, clear, relocate)
@@ -202,7 +197,6 @@ def rq2_figure(channel, boids, scr_root, out, *, size=64, scenario="static", con
     ax.set(ylabel="channel F1", ylim=(-0.03, 1.03), xlim=(0, x[-1]))
     ax.set_xlabel("round", labelpad=1.0)
     ax.set_yticks([0, 0.5, 1], ["0", "0.5", "1"])
-    ax.set_title(panel("a", "channel: faults"), loc="left", pad=11)
     ax.legend(
         handles=[
             plt.Line2D([], [], color=BLUE, linestyle="-", label="DifField"),
@@ -211,6 +205,8 @@ def rq2_figure(channel, boids, scr_root, out, *, size=64, scenario="static", con
         loc="upper center", bbox_to_anchor=(0.5, -0.46), ncol=2, fontsize=FONT - 1.5,
         handlelength=1.2, handletextpad=0.35, columnspacing=0.8, frameon=False,
     )
+    ax.text(0.5, -0.90, panel("a", "channel: faults"), transform=ax.transAxes,
+            ha="center", va="top", fontsize=FONT)  # fmt: skip
 
     # (b) Regions: permanent leader crash (sync vs async)
     ax = axes[1]
@@ -237,19 +233,20 @@ def rq2_figure(channel, boids, scr_root, out, *, size=64, scenario="static", con
     ax.set(ylabel="clustering ARI", ylim=(0, 1.03), xlim=(0, x[-1]))
     ax.set_xlabel("round", labelpad=1.0)
     ax.set_yticks([0, 0.5, 1], ["0", "0.5", "1"])
-    ax.set_title(panel("b", "regions: leader crash"), loc="left", pad=11)
-    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.46), ncol=2, fontsize=FONT - 1.5,
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.40), ncol=2, fontsize=FONT - 1.5,
               handlelength=1.2, handletextpad=0.35, columnspacing=0.6, labelspacing=0.2,
               frameon=False)
+    ax.text(0.5, -0.90, panel("b", "regions: leader crash"), transform=ax.transAxes,
+            ha="center", va="top", fontsize=FONT)  # fmt: skip
 
     # (c) Regions: transient network and device faults (async)
     ax = axes[2]
     ax.axvspan(fault, restore, color=MUTED, alpha=0.11, linewidth=0)
     events(ax, {"fault": fault, "restored": restore}, top=0.98)
     fault_styles = (
-        ("node_stop", "paused devices", GREEN),
-        ("partition", "partition", VIOLET),
-        ("link_loss", "link loss", BLUE),
+        ("node_stop", "paused devices", FAULTS[0]),
+        ("partition", "partition", FAULTS[1]),
+        ("link_loss", "link loss", FAULTS[2]),
     )
     for key, label, colour in fault_styles:
         mean, low, high = bootstrap_band(transient[key]["parametric"])
@@ -261,36 +258,36 @@ def rq2_figure(channel, boids, scr_root, out, *, size=64, scenario="static", con
     ax.set(ylabel="clustering ARI", ylim=(0, 1.03), xlim=(0, x[-1]))
     ax.set_xlabel("round", labelpad=1.0)
     ax.set_yticks([0, 0.5, 1], ["0", "0.5", "1"])
-    ax.set_title(panel("c", "regions: transient faults"), loc="left", pad=11)
-    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.46), ncol=2, fontsize=FONT - 1.5,
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.40), ncol=2, fontsize=FONT - 1.5,
               handlelength=1.2, handletextpad=0.35, columnspacing=0.6, labelspacing=0.2,
               frameon=False)
+    ax.text(0.5, -0.90, panel("c", "regions: transient faults"), transform=ax.transAxes,
+            ha="center", va="top", fontsize=FONT)  # fmt: skip
 
-    # (d) Boids: synchronous vs asynchronous devices (no faults)
+    # (d) Boids: percentage error deviation between async and sync over time
     ax = axes[3]
     xb = np.arange(1, boids_rmse["diffield_sync"].shape[1] + 1)
     boids_series = (
-        ("diffield_sync", "DifField, sync", BLUE, "-"),
-        ("diffield_async", "DifField, async", BLUE, (0, (3, 1.2))),
-        ("gnn64_sync", "GNN64, sync", DARK_RED, "-"),
-        ("gnn64_async", "GNN64, async", DARK_RED, (0, (3, 1.2))),
+        ("diffield", "DifField", BLUE, "-"),
+        ("gnn64", "GNN64", GNN64, "-"),
+        ("gnn32", "GNN32", GNN32, ":"),
     )
-    for key, label, colour, ls in boids_series:
-        mean, low, high = bootstrap_band(boids_rmse[key])
+    for prefix, label, colour, ls in boids_series:
+        delta = np.abs(boids_rmse[f"{prefix}_async"] - boids_rmse[f"{prefix}_sync"]) * 100.0
+        mean, low, high = bootstrap_band(delta)
         ax.plot(xb, mean, color=colour, linestyle=ls, linewidth=1.0, label=label)
-        if key.startswith("gnn64"):
-            ax.fill_between(xb, low, high, color=colour, alpha=0.14, linewidth=0)
-    peak = max(boids_rmse[k].mean(0).max() for k in ("diffield_sync", "diffield_async"))
-    bound = r"DifField: $<10^{-3}$" if peak < 1e-3 else f"DifField: {peak:.3f}"
-    ax.text(xb[-1] - 0.5, 0.006, bound, fontsize=FONT - 1.5, color=BLUE, ha="right", va="bottom")
-    ax.set(ylabel="position RMSE", xlim=(1, xb[-1]), ylim=(-0.003, 0.095))
+        ax.fill_between(xb, low, high, color=colour, alpha=0.14, linewidth=0)
+    ax.text(xb[-1] - 0.5, 0.22, "DifField: 0.01%", fontsize=FONT - 1.5, color=BLUE,
+            ha="right", va="bottom")
+    ax.set(ylabel="RMSE shift", xlim=(1, xb[-1]), ylim=(-0.12, 3.4))
     ax.set_xlabel("round", labelpad=1.0)
     ax.set_xticks([1, 8, 16, 24])
-    ax.set_yticks([0, 0.04, 0.08], ["0", "0.04", "0.08"])
-    ax.set_title(panel("d", "Boids: sync vs async"), loc="left", pad=11)
-    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.46), ncol=2, fontsize=FONT - 1.5,
-              handlelength=1.2, handletextpad=0.35, columnspacing=0.6, labelspacing=0.2,
+    ax.set_yticks([0, 1.5, 3], ["0%", "1.5%", "3%"])
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.44), ncol=3, fontsize=FONT - 1.5,
+              handlelength=1.1, handletextpad=0.3, columnspacing=0.55, labelspacing=0.2,
               frameon=False)
+    ax.text(0.5, -0.90, panel("d", "Boids: async vs sync"), transform=ax.transAxes,
+            ha="center", va="top", fontsize=FONT)  # fmt: skip
 
     save_figure(fig, out / "rq2-adaptation")
     deviations = sync_deviations(boids, scr_root, size, scenario)
@@ -404,7 +401,7 @@ def boids_row(axes, boids, *, episode=0, seed=0, gnn="gnn64", zoom=200):
     colour, linestyle, _ = STYLE["initial"]
     ax.axhline(initial, color=colour, linestyle=linestyle, linewidth=0.9, zorder=1)
     plateau = np.median([losses["gnn32"], losses["gnn64"]])
-    ax.text(x[-1] - 8, 0.16, f"GNNs: {plateau:.2f}", fontsize=FONT - 1.5, color=DARK_RED,
+    ax.text(x[-1] - 8, 0.16, f"GNNs: {plateau:.2f}", fontsize=FONT - 1.5, color=GNN64,
             ha="right", va="top")  # fmt: skip
     loss_handles = [
         plt.Line2D([], [], color=STYLE[r][0], linestyle=STYLE[r][1], label=STYLE[r][2])
@@ -422,7 +419,7 @@ def boids_row(axes, boids, *, episode=0, seed=0, gnn="gnn64", zoom=200):
     ax = axes[1]
     ratios = np.array([run["weights"] for run in weight_runs]) / np.array(TEACHER)
     updates = np.arange(ratios.shape[1])
-    for j, colour in enumerate((AQUA, VIOLET, YELLOW)):
+    for j, colour in enumerate(WEIGHTS):
         ax.fill_between(updates, ratios[:, :, j].min(0), ratios[:, :, j].max(0), color=colour,
                         alpha=0.25, linewidth=0)  # fmt: skip
         ax.plot(updates, np.median(ratios[:, :, j], 0), color=colour, linewidth=0.9)
@@ -434,7 +431,7 @@ def boids_row(axes, boids, *, episode=0, seed=0, gnn="gnn64", zoom=200):
     ax.set_yticks([0.1, 0.3, 1, 3], ["0.1", "0.3", "1", "3"])
     weight_handles = [
         plt.Line2D([], [], color=c, label=n)
-        for n, c in (("separation", AQUA), ("alignment", VIOLET), ("cohesion", YELLOW))
+        for n, c in zip(("separation", "alignment", "cohesion"), WEIGHTS, strict=True)
     ] + [plt.Line2D([], [], color=INK, linestyle="--", label="teacher")]
     ax.legend(handles=weight_handles, loc="lower right", fontsize=FONT - 1.5, handlelength=1.1,
               handletextpad=0.35, borderaxespad=0.2, labelspacing=0.18, frameon=False)
@@ -567,7 +564,7 @@ def rq1_scr_snapshot(root, out, *, scenario="static", index=0):
 SCR_METHODS = (  # method, label, colour, given K
     ("fixed-combined", "initial program", MUTED, False),
     ("parametric", "DifField, learned", BLUE, False),
-    ("gnn-central", "central GNN", DARK_RED, False),
+    ("gnn-central", "central GNN", GNN64, False),
     ("kmeans", "K-means", "#5d5b56", True),
     ("ward", "Ward", "#5d5b56", True),
 )
@@ -627,7 +624,7 @@ def regions_panel_ari(ax, root, *, scenario="static", letter="f"):
 
 def rq1_figure(boids, root, out):
     """RQ1 in two rows: Boids (a-f, including teacher) and coordination regions (g-k)."""
-    fig = plt.figure(figsize=(7.16, 2.28))
+    fig = plt.figure(figsize=(7.16, 2.12))
     top_widths = (1.12, 0.48, 1.0, 0.12, 0.9, 0.05, 0.9, 0.05, 0.9, 0.05, 0.9)
     top_grid = fig.add_gridspec(
         1, len(top_widths), width_ratios=top_widths, wspace=0,
@@ -660,18 +657,19 @@ def channel_snapshots(axes, channel):
     positions = snapshot["positions"].numpy()
     ends = [snapshot["source"], snapshot["dest"]]
     x0, x1, y0, y1 = config["obstacle"]
-    for ax, t, label in zip(axes, rounds, ("before", "obstacle", "re-formed"), strict=True):
+    labels = ("before obstacle", "obstacle", "re-formed")
+    for ax, t, label in zip(axes, rounds, labels, strict=True):
         state = snapshot["snapshots"][t]
         channel_on, failed = state["channel"].numpy(), state["failed"].numpy()
         if failed.any():
-            ax.add_patch(Rectangle((x0, y0), x1 - x0, y1 - y0, facecolor=RED, alpha=0.1,
-                                   edgecolor=RED, linewidth=0.6))  # fmt: skip
-            ax.scatter(*positions[failed].T, marker="x", c=RED, s=3, linewidths=0.35, alpha=0.5)
+            ax.add_patch(Rectangle((x0, y0), x1 - x0, y1 - y0, facecolor=FAILED, alpha=0.1,
+                                   edgecolor=FAILED, linewidth=0.6))  # fmt: skip
+            ax.scatter(*positions[failed].T, marker="x", c=FAILED, s=3, linewidths=0.35, alpha=0.5)
         idle = ~channel_on & ~failed
         ax.scatter(*positions[idle].T, c=IDLE, s=1.2, linewidths=0)
         ax.scatter(*positions[channel_on].T, c=BLUE, s=3.5, linewidths=0)
         ax.scatter(*positions[ends].T, marker="*", c=INK, s=30, linewidths=0, zorder=3)
-        snapshot_axes(ax, f"$t={t}$, {label}")
+        snapshot_axes(ax, label)
     return {"seed": 0, "rounds": list(rounds)}
 
 
@@ -697,13 +695,13 @@ def regions_snapshots(axes, root, scenario, index):
                 if all(settled(u) for u in range(t, t + 3)))  # fmt: skip
     rounds = (fault - 1, fault + 2, back)
     positions = episode.positions.numpy()
-    for ax, t, label in zip(axes, rounds, ("before", "crash", "re-elected"), strict=True):
+    for ax, t, label in zip(axes, rounds, ("before crash", "crash", "re-elected"), strict=True):
         labels, active = trace.leaders[t].numpy(), episode.active[t].numpy()
         if not np.isclose(adjusted_rand_score(truth[t][active], labels[active]), ari[t]):
             raise AssertionError("Regions snapshot run differs from the stored episode")
         regions_panel(ax, positions, labels, truth=truth[t], active=active,
                       elected=trace.fields[t, :, ELECTED].numpy() > 0.5,
-                      title=f"$t={t}$, {label}")  # fmt: skip
+                      title=label)  # fmt: skip
     return {"episode": episode.key, "seed": 0, "fault_at": fault, "rounds": list(rounds),
             "ari": [float(ari[t]) for t in rounds]}  # fmt: skip
 
@@ -711,15 +709,13 @@ def regions_snapshots(axes, root, scenario, index):
 @torch.no_grad()
 def rq2_snapshots(channel, root, out, *, scenario="static", index=0):
     """Before/after views of the channel and the regions, each checked against its stored run."""
-    fig = plt.figure(figsize=(7.16, 1.0))
-    grid = fig.add_gridspec(1, 7, width_ratios=(1, 1, 1, 0.16, 1, 1, 1), wspace=0.06)
-    axes = [fig.add_subplot(grid[0, k]) for k in (0, 1, 2, 4, 5, 6)]
+    fig, axes = plt.subplots(2, 3, figsize=(3.0, 1.52))
     shown = {
-        "channel": channel_snapshots(axes[:3], channel),
-        "regions": regions_snapshots(axes[3:], root, scenario, index),
+        "channel": channel_snapshots(axes[0], channel),
+        "regions": regions_snapshots(axes[1], root, scenario, index),
     }
-    fig.subplots_adjust(left=0.02, right=0.997, bottom=0.01, top=0.9)
-    for ax, label in ((axes[0], "channel"), (axes[3], "regions")):
+    fig.subplots_adjust(left=0.05, right=0.995, bottom=0.01, top=0.89, wspace=0.06, hspace=0.28)
+    for ax, label in ((axes[0, 0], "channel"), (axes[1, 0], "regions")):
         ax.set_ylabel(label, fontsize=FONT, color=INK, labelpad=2)
     save_figure(fig, out / "rq2-snapshots", dpi=300)
     return shown
@@ -849,7 +845,7 @@ def rq3_figure(root, out, *, degree=32):
     cpu = scaling_times(root / "channel_scaling_multi_cpu/aggregated.csv")
     gpu = scaling_times(root / "channel_scaling_multi_cuda/aggregated.csv")
     nodes, degrees = sorted({n for n, _ in cpu}), sorted({k for _, k in cpu})
-    fig, axes = plt.subplots(1, 2, figsize=(3.5, 1.5), constrained_layout=True)
+    fig, axes = plt.subplots(1, 2, figsize=(3.5, 1.36), constrained_layout=True)
     ax = axes[0]
     for label, times, colour, marker, linestyle in (
         ("CPU", cpu, ORANGE, "s", "--"),

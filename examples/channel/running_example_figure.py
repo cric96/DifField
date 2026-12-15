@@ -27,7 +27,7 @@ import matplotlib.patheffects as pe
 from channel.core import CHANNEL_THRESHOLD, build_snapshot_payloads, channel_body
 from matplotlib.patches import Rectangle
 from shared.plotting.common import plt
-from shared.plotting.style import FIG_WIDTH_1COL, GREEN, INK, ORANGE, RED
+from shared.plotting.style import FIG_WIDTH_1COL, INK, ORANGE
 
 from diffield.dsl import branch, field
 from diffield.sim import SimulationEngine, SnapshotRecorder, SpatialScenario
@@ -127,8 +127,8 @@ def frame(ax, letter, title):
 def endpoints(ax, run, size):
     halo = [pe.withStroke(linewidth=1.6, foreground="white")]
     for idx, colour, label, offset, align in (
-        (run["source"], GREEN, "S", (0.075, -0.02), "left"),
-        (run["dest"], RED, "T", (-0.075, 0.02), "right"),
+        (run["source"], INK, "S", (0.075, -0.02), "left"),
+        (run["dest"], INK, "T", (-0.075, 0.02), "right"),
     ):
         x, y = run["positions"][idx]
         ax.scatter([x], [y], s=size, marker="*", c=colour, edgecolors="white",
