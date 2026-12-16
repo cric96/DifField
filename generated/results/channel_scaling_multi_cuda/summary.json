@@ -1,0 +1,75 @@
+{
+  "configuration": {
+    "node_counts": [
+      1000,
+      2000,
+      4000,
+      8000,
+      16000,
+      32000
+    ],
+    "k_neighbors": [
+      4,
+      8,
+      12,
+      16,
+      32
+    ],
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132
+    ],
+    "rounds": 100,
+    "tolerance": 0.01,
+    "obstacle_ratio": 0.15,
+    "device": "cuda",
+    "skip_plots": false
+  },
+  "runtime": {
+    "total_benchmark_seconds": 178.59250078600598,
+    "trial_count": 960,
+    "successful_trial_count": 960
+  },
+  "artifacts": {
+    "raw_csv": "generated/results/channel_scaling_multi_cuda/raw_runs.csv",
+    "aggregated_csv": "generated/results/channel_scaling_multi_cuda/aggregated.csv",
+    "report_markdown": "generated/results/channel_scaling_multi_cuda/growth_report.md",
+    "summary_json": "generated/results/channel_scaling_multi_cuda/summary.json",
+    "runtime_matrix_plot": "generated/results/channel_scaling_multi_cuda/runtime_matrix.png",
+    "scaling_trend_plot": "generated/results/channel_scaling_multi_cuda/scaling_trend.png",
+    "relative_scaling_plot": "generated/results/channel_scaling_multi_cuda/relative_scaling.png",
+    "heatmap_plot": "generated/results/channel_scaling_multi_cuda/runtime_heatmap.png",
+    "plot_3d_bar_plot": "generated/results/channel_scaling_multi_cuda/runtime_3d_bar.png",
+    "plot_linearity_plot": "generated/results/channel_scaling_multi_cuda/linearity_check.png"
+  }
+}

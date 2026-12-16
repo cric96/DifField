@@ -114,6 +114,11 @@ shows how, and what else the language offers.
   and VMAS controllers, on their way to a repository of their own.
   [Experiments](examples/README.md)
 
+## Reproducing the SEAMS paper
+
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the commands behind each
+research question and figure, experiment protocols and checks for all three RQs.
+
 ## Development
 
 ```bash

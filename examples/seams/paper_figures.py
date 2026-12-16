@@ -879,7 +879,7 @@ def rq3_figure(root, out, *, degree=32):
             "gpu_seconds": {f"N{n}": gpu[n, degree] for n in nodes}}  # fmt: skip
 
 
-def paper_figures(profile="paper-cpu", figures=None):
+def paper_figures(profile="paper-cpu", figures=None, *, numbers_path=None):
     style()
     generated = PROJECT / "generated/seams"
     channel = generated / f"channel-adaptation-{profile}"
@@ -901,6 +901,6 @@ def paper_figures(profile="paper-cpu", figures=None):
     numbers["boids_adaptation"] = read_json(boids / "adaptation/summary.json")["summary"]
     numbers["boids_devices"] = read_json(boids / "devices/summary.json")["summary"]
     numbers["rq3"] = rq3_figure(PROJECT / "generated/results", out)
-    json_write(generated / f"paper-numbers-{profile}.json", numbers)
+    json_write(numbers_path or generated / f"paper-numbers-{profile}.json", numbers)
     print(f"Paper figures: {out}", flush=True)
     return numbers

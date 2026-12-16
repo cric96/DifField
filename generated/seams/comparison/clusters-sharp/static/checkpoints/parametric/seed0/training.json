@@ -1,0 +1,3275 @@
+{
+  "best_score": 0.02775268703701602,
+  "complete": true,
+  "history": [
+    {
+      "step": 0,
+      "validation_error": 0.0016667463351041079,
+      "validation_hard": 0.036377441184595224,
+      "validation_leaders": 0.1157023161649704
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.035207804292440414,
+      "gradient_norm_metric": 0.03465738520026207,
+      "gradient_norm_strength": 0.0062012276612222195,
+      "step": 1,
+      "training_surrogate": 0.06459019333124161
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.033931899815797806,
+      "gradient_norm_metric": 0.03361700475215912,
+      "gradient_norm_strength": 0.00461203558370471,
+      "step": 2,
+      "training_surrogate": 0.06276977062225342
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.032345425337553024,
+      "gradient_norm_metric": 0.032008133828639984,
+      "gradient_norm_strength": 0.004658965859562159,
+      "step": 3,
+      "training_surrogate": 0.06081985682249069
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.031173739582300186,
+      "gradient_norm_metric": 0.030993161723017693,
+      "gradient_norm_strength": 0.0033505160827189684,
+      "step": 4,
+      "training_surrogate": 0.05945592746138573
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.029469521716237068,
+      "gradient_norm_metric": 0.029417140409350395,
+      "gradient_norm_strength": 0.001756281009875238,
+      "step": 5,
+      "training_surrogate": 0.05715247243642807
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.02836434729397297,
+      "gradient_norm_metric": 0.028326550498604774,
+      "gradient_norm_strength": 0.0014638002030551434,
+      "step": 6,
+      "training_surrogate": 0.0552997887134552
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.02876964397728443,
+      "gradient_norm_metric": 0.028704769909381866,
+      "gradient_norm_strength": 0.001930959289893508,
+      "step": 7,
+      "training_surrogate": 0.0540892593562603
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.02836843766272068,
+      "gradient_norm_metric": 0.028294341638684273,
+      "gradient_norm_strength": 0.002049010246992111,
+      "step": 8,
+      "training_surrogate": 0.05226337909698486
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.027756182476878166,
+      "gradient_norm_metric": 0.027581380680203438,
+      "gradient_norm_strength": 0.0031101617496460676,
+      "step": 9,
+      "training_surrogate": 0.05054648965597153
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.02738538384437561,
+      "gradient_norm_metric": 0.027249328792095184,
+      "gradient_norm_strength": 0.0027264205273240805,
+      "step": 10,
+      "training_surrogate": 0.049474213272333145
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.026524150744080544,
+      "gradient_norm_metric": 0.026418276131153107,
+      "gradient_norm_strength": 0.0023675390984863043,
+      "step": 11,
+      "training_surrogate": 0.04835817962884903
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.024891149252653122,
+      "gradient_norm_metric": 0.024771690368652344,
+      "gradient_norm_strength": 0.0024357056245207787,
+      "step": 12,
+      "training_surrogate": 0.047411445528268814
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.023883845657110214,
+      "gradient_norm_metric": 0.023598959669470787,
+      "gradient_norm_strength": 0.003677927888929844,
+      "step": 13,
+      "training_surrogate": 0.04644771292805672
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.023608984425663948,
+      "gradient_norm_metric": 0.023391013965010643,
+      "gradient_norm_strength": 0.0032007081899791956,
+      "step": 14,
+      "training_surrogate": 0.04503113031387329
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.023230409249663353,
+      "gradient_norm_metric": 0.0231951754540205,
+      "gradient_norm_strength": 0.0012789927423000336,
+      "step": 15,
+      "training_surrogate": 0.044274523854255676
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.022917546331882477,
+      "gradient_norm_metric": 0.022739259526133537,
+      "gradient_norm_strength": 0.0028530769050121307,
+      "step": 16,
+      "training_surrogate": 0.04287898913025856
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.022979123517870903,
+      "gradient_norm_metric": 0.022376151755452156,
+      "gradient_norm_strength": 0.005229528062045574,
+      "step": 17,
+      "training_surrogate": 0.042206842452287674
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.022243699058890343,
+      "gradient_norm_metric": 0.021501116454601288,
+      "gradient_norm_strength": 0.005699481349438429,
+      "step": 18,
+      "training_surrogate": 0.04161124676465988
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.02145206928253174,
+      "gradient_norm_metric": 0.020704327151179314,
+      "gradient_norm_strength": 0.005614459980279207,
+      "step": 19,
+      "training_surrogate": 0.040556900203228
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.020516199991106987,
+      "gradient_norm_metric": 0.020029960200190544,
+      "gradient_norm_strength": 0.004440173506736755,
+      "step": 20,
+      "training_surrogate": 0.04002196341753006,
+      "validation_error": 2.490089331833121e-14,
+      "validation_hard": 0.02775268703701602,
+      "validation_leaders": 0.0925089567899704
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.019800342619419098,
+      "gradient_norm_metric": 0.019560523331165314,
+      "gradient_norm_strength": 0.0030723719391971827,
+      "step": 21,
+      "training_surrogate": 0.03954637050628662
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.019167980179190636,
+      "gradient_norm_metric": 0.019149739295244217,
+      "gradient_norm_strength": 0.0008360125357285142,
+      "step": 22,
+      "training_surrogate": 0.039051998406648636
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.01879660226404667,
+      "gradient_norm_metric": 0.018719831481575966,
+      "gradient_norm_strength": 0.0016970977885648608,
+      "step": 23,
+      "training_surrogate": 0.03861583024263382
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.018367895856499672,
+      "gradient_norm_metric": 0.018200743943452835,
+      "gradient_norm_strength": 0.0024723464157432318,
+      "step": 24,
+      "training_surrogate": 0.038221556693315506
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.017584437504410744,
+      "gradient_norm_metric": 0.017375366762280464,
+      "gradient_norm_strength": 0.0027035248931497335,
+      "step": 25,
+      "training_surrogate": 0.037843942642211914
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.016831640154123306,
+      "gradient_norm_metric": 0.016650773584842682,
+      "gradient_norm_strength": 0.0024608690291643143,
+      "step": 26,
+      "training_surrogate": 0.03743606433272362
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.016273993998765945,
+      "gradient_norm_metric": 0.01612345315515995,
+      "gradient_norm_strength": 0.0022084233351051807,
+      "step": 27,
+      "training_surrogate": 0.03696379438042641
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.015851175412535667,
+      "gradient_norm_metric": 0.01577119715511799,
+      "gradient_norm_strength": 0.0015903213061392307,
+      "step": 28,
+      "training_surrogate": 0.036462362855672836
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.015354105271399021,
+      "gradient_norm_metric": 0.015320907346904278,
+      "gradient_norm_strength": 0.0010091301519423723,
+      "step": 29,
+      "training_surrogate": 0.03597657009959221
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.014978807419538498,
+      "gradient_norm_metric": 0.014959265477955341,
+      "gradient_norm_strength": 0.0007648685132153332,
+      "step": 30,
+      "training_surrogate": 0.03547781705856323
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.014582113362848759,
+      "gradient_norm_metric": 0.014427559450268745,
+      "gradient_norm_strength": 0.0021174419671297073,
+      "step": 31,
+      "training_surrogate": 0.03514205664396286
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.014192750677466393,
+      "gradient_norm_metric": 0.013942486606538296,
+      "gradient_norm_strength": 0.0026535305660218,
+      "step": 32,
+      "training_surrogate": 0.03479790315032005
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.013753294944763184,
+      "gradient_norm_metric": 0.013521486893296242,
+      "gradient_norm_strength": 0.002514457795768976,
+      "step": 33,
+      "training_surrogate": 0.03445621207356453
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.013184651732444763,
+      "gradient_norm_metric": 0.013039052486419678,
+      "gradient_norm_strength": 0.00195400626398623,
+      "step": 34,
+      "training_surrogate": 0.03428656607866287
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.012692932039499283,
+      "gradient_norm_metric": 0.01261205319315195,
+      "gradient_norm_strength": 0.0014306062366813421,
+      "step": 35,
+      "training_surrogate": 0.03404579311609268
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.012288717553019524,
+      "gradient_norm_metric": 0.012281321920454502,
+      "gradient_norm_strength": 0.00042627446237020195,
+      "step": 36,
+      "training_surrogate": 0.03392237052321434
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.011891343630850315,
+      "gradient_norm_metric": 0.011881625279784203,
+      "gradient_norm_strength": 0.000480650516692549,
+      "step": 37,
+      "training_surrogate": 0.033857811242341995
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.011524724774062634,
+      "gradient_norm_metric": 0.011495968326926231,
+      "gradient_norm_strength": 0.0008136285468935966,
+      "step": 38,
+      "training_surrogate": 0.03371002525091171
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.011258781887590885,
+      "gradient_norm_metric": 0.011198189109563828,
+      "gradient_norm_strength": 0.0011665010824799538,
+      "step": 39,
+      "training_surrogate": 0.03362143784761429
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.010863048024475574,
+      "gradient_norm_metric": 0.010789917781949043,
+      "gradient_norm_strength": 0.0012583672069013119,
+      "step": 40,
+      "training_surrogate": 0.03347533568739891,
+      "validation_error": 2.421128483245591e-14,
+      "validation_hard": 0.02813110426070727,
+      "validation_leaders": 0.0937703475356102
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.01048094779253006,
+      "gradient_norm_metric": 0.010442852973937988,
+      "gradient_norm_strength": 0.0008927964954636991,
+      "step": 41,
+      "training_surrogate": 0.03331465646624565
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.010053299367427826,
+      "gradient_norm_metric": 0.010034146718680859,
+      "gradient_norm_strength": 0.0006202704389579594,
+      "step": 42,
+      "training_surrogate": 0.03319455310702324
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.009793894365429878,
+      "gradient_norm_metric": 0.009793691337108612,
+      "gradient_norm_strength": 6.313531048363075e-05,
+      "step": 43,
+      "training_surrogate": 0.033079952001571655
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.009446562267839909,
+      "gradient_norm_metric": 0.009440912865102291,
+      "gradient_norm_strength": 0.0003266411949880421,
+      "step": 44,
+      "training_surrogate": 0.03298386186361313
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.009224548935890198,
+      "gradient_norm_metric": 0.009224276058375835,
+      "gradient_norm_strength": 7.096279296092689e-05,
+      "step": 45,
+      "training_surrogate": 0.03278827294707298
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.008972828276455402,
+      "gradient_norm_metric": 0.008947343565523624,
+      "gradient_norm_strength": 0.0006757890223525465,
+      "step": 46,
+      "training_surrogate": 0.03272989019751549
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.008735394105315208,
+      "gradient_norm_metric": 0.008660698309540749,
+      "gradient_norm_strength": 0.0011399193899706006,
+      "step": 47,
+      "training_surrogate": 0.03258587792515755
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.008405758067965508,
+      "gradient_norm_metric": 0.008340848609805107,
+      "gradient_norm_strength": 0.0010425992077216506,
+      "step": 48,
+      "training_surrogate": 0.03245336562395096
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.008237411268055439,
+      "gradient_norm_metric": 0.008196393959224224,
+      "gradient_norm_strength": 0.0008210137602873147,
+      "step": 49,
+      "training_surrogate": 0.03245512768626213
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.008000815287232399,
+      "gradient_norm_metric": 0.007941913791000843,
+      "gradient_norm_strength": 0.0009690445731393993,
+      "step": 50,
+      "training_surrogate": 0.032518669962882996
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.007758287712931633,
+      "gradient_norm_metric": 0.007700539659708738,
+      "gradient_norm_strength": 0.0009448360069654882,
+      "step": 51,
+      "training_surrogate": 0.032471682876348495
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.007519789505749941,
+      "gradient_norm_metric": 0.007510195020586252,
+      "gradient_norm_strength": 0.0003797464305534959,
+      "step": 52,
+      "training_surrogate": 0.032346539199352264
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.007229626644402742,
+      "gradient_norm_metric": 0.00722823292016983,
+      "gradient_norm_strength": 0.0001419561158400029,
+      "step": 53,
+      "training_surrogate": 0.032348304986953735
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.007130429148674011,
+      "gradient_norm_metric": 0.0071211811155080795,
+      "gradient_norm_strength": 0.0003630365536082536,
+      "step": 54,
+      "training_surrogate": 0.03226836770772934
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.006894262507557869,
+      "gradient_norm_metric": 0.006888770032674074,
+      "gradient_norm_strength": 0.0002751423744484782,
+      "step": 55,
+      "training_surrogate": 0.032251935452222824
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.006591718643903732,
+      "gradient_norm_metric": 0.006588249001652002,
+      "gradient_norm_strength": 0.00021384708816185594,
+      "step": 56,
+      "training_surrogate": 0.03209133446216583
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0065271882340312,
+      "gradient_norm_metric": 0.006498272065073252,
+      "gradient_norm_strength": 0.0006137153832241893,
+      "step": 57,
+      "training_surrogate": 0.03183441236615181
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.006381243001669645,
+      "gradient_norm_metric": 0.006274718791246414,
+      "gradient_norm_strength": 0.0011611065128818154,
+      "step": 58,
+      "training_surrogate": 0.03141086548566818
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.006234556902199984,
+      "gradient_norm_metric": 0.0060021039098501205,
+      "gradient_norm_strength": 0.0016865478828549385,
+      "step": 59,
+      "training_surrogate": 0.03140391781926155
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.006528809666633606,
+      "gradient_norm_metric": 0.005682520568370819,
+      "gradient_norm_strength": 0.0032147031743079424,
+      "step": 60,
+      "training_surrogate": 0.03118702955543995,
+      "validation_error": 2.4790314861133055e-14,
+      "validation_hard": 0.028576661646390906,
+      "validation_leaders": 0.0952555388212204
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.005841423757374287,
+      "gradient_norm_metric": 0.0053241439163684845,
+      "gradient_norm_strength": 0.0024032732471823692,
+      "step": 61,
+      "training_surrogate": 0.030975021421909332
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0054781390354037285,
+      "gradient_norm_metric": 0.00500178337097168,
+      "gradient_norm_strength": 0.0022343171294778585,
+      "step": 62,
+      "training_surrogate": 0.030866248533129692
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.004790793638676405,
+      "gradient_norm_metric": 0.00467330077663064,
+      "gradient_norm_strength": 0.0010544968536123633,
+      "step": 63,
+      "training_surrogate": 0.03075454570353031
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.004416302777826786,
+      "gradient_norm_metric": 0.004361267201602459,
+      "gradient_norm_strength": 0.0006950395763851702,
+      "step": 64,
+      "training_surrogate": 0.03070353902876377
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0041772169061005116,
+      "gradient_norm_metric": 0.004045817069709301,
+      "gradient_norm_strength": 0.0010394734563305974,
+      "step": 65,
+      "training_surrogate": 0.030690692365169525
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.003978077322244644,
+      "gradient_norm_metric": 0.003793025156483054,
+      "gradient_norm_strength": 0.0011991903884336352,
+      "step": 66,
+      "training_surrogate": 0.030666908249258995
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.003822027938440442,
+      "gradient_norm_metric": 0.003605792298913002,
+      "gradient_norm_strength": 0.0012673434102907777,
+      "step": 67,
+      "training_surrogate": 0.030603468418121338
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.003673072438687086,
+      "gradient_norm_metric": 0.003435251535847783,
+      "gradient_norm_strength": 0.0013001956976950169,
+      "step": 68,
+      "training_surrogate": 0.030544506385922432
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.003528196131810546,
+      "gradient_norm_metric": 0.003276609815657139,
+      "gradient_norm_strength": 0.0013084327802062035,
+      "step": 69,
+      "training_surrogate": 0.030482904985547066
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0033528227359056473,
+      "gradient_norm_metric": 0.003140085842460394,
+      "gradient_norm_strength": 0.0011752790305763483,
+      "step": 70,
+      "training_surrogate": 0.030438147485256195
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.003166183130815625,
+      "gradient_norm_metric": 0.0030159889720380306,
+      "gradient_norm_strength": 0.0009636007016524673,
+      "step": 71,
+      "training_surrogate": 0.030388539656996727
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0029944940470159054,
+      "gradient_norm_metric": 0.0029025725089013577,
+      "gradient_norm_strength": 0.0007362524629570544,
+      "step": 72,
+      "training_surrogate": 0.03034614585340023
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0028400039300322533,
+      "gradient_norm_metric": 0.0027875034138560295,
+      "gradient_norm_strength": 0.0005435507628135383,
+      "step": 73,
+      "training_surrogate": 0.030318833887577057
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0027344098780304193,
+      "gradient_norm_metric": 0.002700705314055085,
+      "gradient_norm_strength": 0.00042800477240234613,
+      "step": 74,
+      "training_surrogate": 0.03023194707930088
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0026262460742145777,
+      "gradient_norm_metric": 0.002598732942715287,
+      "gradient_norm_strength": 0.0003791505878325552,
+      "step": 75,
+      "training_surrogate": 0.03022136725485325
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.002549522090703249,
+      "gradient_norm_metric": 0.002517910674214363,
+      "gradient_norm_strength": 0.0004002361965831369,
+      "step": 76,
+      "training_surrogate": 0.030210964381694794
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0024914040695875883,
+      "gradient_norm_metric": 0.00244483957067132,
+      "gradient_norm_strength": 0.00047943065874278545,
+      "step": 77,
+      "training_surrogate": 0.030185548588633537
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0024283267557621002,
+      "gradient_norm_metric": 0.0023691514506936073,
+      "gradient_norm_strength": 0.0005328150582499802,
+      "step": 78,
+      "training_surrogate": 0.03017532266676426
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.002377079101279378,
+      "gradient_norm_metric": 0.0023060855455696583,
+      "gradient_norm_strength": 0.0005766058457084,
+      "step": 79,
+      "training_surrogate": 0.030155153945088387
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0023362748324871063,
+      "gradient_norm_metric": 0.002242602873593569,
+      "gradient_norm_strength": 0.0006549134850502014,
+      "step": 80,
+      "training_surrogate": 0.030150000005960464,
+      "validation_error": 2.422705827999968e-14,
+      "validation_hard": 0.028570557385707285,
+      "validation_leaders": 0.0952351912856102
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.002301531145349145,
+      "gradient_norm_metric": 0.0021923210006207228,
+      "gradient_norm_strength": 0.000700552889611572,
+      "step": 81,
+      "training_surrogate": 0.030132023617625237
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.002249903744086623,
+      "gradient_norm_metric": 0.002146088983863592,
+      "gradient_norm_strength": 0.0006755509530194104,
+      "step": 82,
+      "training_surrogate": 0.030119208618998528
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0022283426951617002,
+      "gradient_norm_metric": 0.002103977371007204,
+      "gradient_norm_strength": 0.0007340231095440686,
+      "step": 83,
+      "training_surrogate": 0.030098803341388702
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0021647666580975056,
+      "gradient_norm_metric": 0.0020631777588278055,
+      "gradient_norm_strength": 0.0006553719867952168,
+      "step": 84,
+      "training_surrogate": 0.030054690316319466
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0020977018866688013,
+      "gradient_norm_metric": 0.0020227828063070774,
+      "gradient_norm_strength": 0.0005556109827011824,
+      "step": 85,
+      "training_surrogate": 0.030042558908462524
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.002038292121142149,
+      "gradient_norm_metric": 0.0019843571353703737,
+      "gradient_norm_strength": 0.0004657916142605245,
+      "step": 86,
+      "training_surrogate": 0.030025674030184746
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0019912386778742075,
+      "gradient_norm_metric": 0.0019529762212187052,
+      "gradient_norm_strength": 0.00038847807445563376,
+      "step": 87,
+      "training_surrogate": 0.029997067525982857
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0019438075833022594,
+      "gradient_norm_metric": 0.0019146266859024763,
+      "gradient_norm_strength": 0.00033554830588400364,
+      "step": 88,
+      "training_surrogate": 0.029995614662766457
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0019165807170793414,
+      "gradient_norm_metric": 0.0018807633314281702,
+      "gradient_norm_strength": 0.0003687965509016067,
+      "step": 89,
+      "training_surrogate": 0.029970955103635788
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0018933878745883703,
+      "gradient_norm_metric": 0.0018344909185543656,
+      "gradient_norm_strength": 0.0004685729509219527,
+      "step": 90,
+      "training_surrogate": 0.029988305643200874
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0018577618757262826,
+      "gradient_norm_metric": 0.0017973408102989197,
+      "gradient_norm_strength": 0.0004699415876530111,
+      "step": 91,
+      "training_surrogate": 0.029988380149006844
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0018227819819003344,
+      "gradient_norm_metric": 0.0017664057668298483,
+      "gradient_norm_strength": 0.0004498276102822274,
+      "step": 92,
+      "training_surrogate": 0.029977770522236824
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001785141765139997,
+      "gradient_norm_metric": 0.0017350111156702042,
+      "gradient_norm_strength": 0.0004200804396532476,
+      "step": 93,
+      "training_surrogate": 0.0299545731395483
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0017495695501565933,
+      "gradient_norm_metric": 0.0017055966891348362,
+      "gradient_norm_strength": 0.0003897865826729685,
+      "step": 94,
+      "training_surrogate": 0.029953183606266975
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0017191908555105329,
+      "gradient_norm_metric": 0.0016810290981084108,
+      "gradient_norm_strength": 0.0003602197684813291,
+      "step": 95,
+      "training_surrogate": 0.029950903728604317
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0016917350003495812,
+      "gradient_norm_metric": 0.001656541135162115,
+      "gradient_norm_strength": 0.00034327656612731516,
+      "step": 96,
+      "training_surrogate": 0.0299376267939806
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0016687934985384345,
+      "gradient_norm_metric": 0.001634091604501009,
+      "gradient_norm_strength": 0.00033855027868412435,
+      "step": 97,
+      "training_surrogate": 0.02992519550025463
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0016493998700752854,
+      "gradient_norm_metric": 0.0016120226355269551,
+      "gradient_norm_strength": 0.0003491461102385074,
+      "step": 98,
+      "training_surrogate": 0.029915036633610725
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001632160390727222,
+      "gradient_norm_metric": 0.0015900820726528764,
+      "gradient_norm_strength": 0.0003682211390696466,
+      "step": 99,
+      "training_surrogate": 0.02991344779729843
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0016111264703795314,
+      "gradient_norm_metric": 0.0015665940009057522,
+      "gradient_norm_strength": 0.0003761806874535978,
+      "step": 100,
+      "training_surrogate": 0.029909711331129074,
+      "validation_error": 2.510797932140773e-14,
+      "validation_hard": 0.028533936291958165,
+      "validation_leaders": 0.0951131209731102
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0016011632978916168,
+      "gradient_norm_metric": 0.0015467809280380607,
+      "gradient_norm_strength": 0.0004137542564421892,
+      "step": 101,
+      "training_surrogate": 0.029901044443249702
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0015806191368028522,
+      "gradient_norm_metric": 0.0015278997598215938,
+      "gradient_norm_strength": 0.00040482013719156384,
+      "step": 102,
+      "training_surrogate": 0.02990531548857689
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0015540074091404676,
+      "gradient_norm_metric": 0.001505497028119862,
+      "gradient_norm_strength": 0.00038525022682733834,
+      "step": 103,
+      "training_surrogate": 0.029909037053585052
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001526920939795673,
+      "gradient_norm_metric": 0.0014860021183267236,
+      "gradient_norm_strength": 0.000351119990227744,
+      "step": 104,
+      "training_surrogate": 0.029898585751652718
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001502076629549265,
+      "gradient_norm_metric": 0.0014685573987662792,
+      "gradient_norm_strength": 0.0003155524318572134,
+      "step": 105,
+      "training_surrogate": 0.02988927997648716
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0014789054403081536,
+      "gradient_norm_metric": 0.0014526820741593838,
+      "gradient_norm_strength": 0.0002772656735032797,
+      "step": 106,
+      "training_surrogate": 0.029887352138757706
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0014591602375730872,
+      "gradient_norm_metric": 0.001437943079508841,
+      "gradient_norm_strength": 0.00024792758631519973,
+      "step": 107,
+      "training_surrogate": 0.029882431030273438
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0014459770172834396,
+      "gradient_norm_metric": 0.0014267879305407405,
+      "gradient_norm_strength": 0.00023478867660742253,
+      "step": 108,
+      "training_surrogate": 0.029872775077819824
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0014317905297502875,
+      "gradient_norm_metric": 0.001412373036146164,
+      "gradient_norm_strength": 0.00023500353563576937,
+      "step": 109,
+      "training_surrogate": 0.02987835742533207
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0014127573231235147,
+      "gradient_norm_metric": 0.0013971825828775764,
+      "gradient_norm_strength": 0.0002091987116727978,
+      "step": 110,
+      "training_surrogate": 0.0298748891800642
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001397044863551855,
+      "gradient_norm_metric": 0.0013851658441126347,
+      "gradient_norm_strength": 0.00018179694598075002,
+      "step": 111,
+      "training_surrogate": 0.029864933341741562
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001382809248752892,
+      "gradient_norm_metric": 0.0013733787927776575,
+      "gradient_norm_strength": 0.00016122036322485656,
+      "step": 112,
+      "training_surrogate": 0.02986084669828415
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0013658610405400395,
+      "gradient_norm_metric": 0.0013575872872024775,
+      "gradient_norm_strength": 0.000150110456161201,
+      "step": 113,
+      "training_surrogate": 0.02986384741961956
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0013515049358829856,
+      "gradient_norm_metric": 0.0013435084838420153,
+      "gradient_norm_strength": 0.0001468013651901856,
+      "step": 114,
+      "training_surrogate": 0.029864277690649033
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0013390869135037065,
+      "gradient_norm_metric": 0.0013310915092006326,
+      "gradient_norm_strength": 0.0001461134961573407,
+      "step": 115,
+      "training_surrogate": 0.029842589050531387
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001325425342656672,
+      "gradient_norm_metric": 0.0013178978115320206,
+      "gradient_norm_strength": 0.00014105881564319134,
+      "step": 116,
+      "training_surrogate": 0.029839452356100082
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0013132889289408922,
+      "gradient_norm_metric": 0.0013063694350421429,
+      "gradient_norm_strength": 0.00013463481445796788,
+      "step": 117,
+      "training_surrogate": 0.029842490330338478
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001300931442528963,
+      "gradient_norm_metric": 0.001294734189286828,
+      "gradient_norm_strength": 0.00012683033128269017,
+      "step": 118,
+      "training_surrogate": 0.029832324013113976
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0012995438883081079,
+      "gradient_norm_metric": 0.0012812464265152812,
+      "gradient_norm_strength": 0.0002173060638597235,
+      "step": 119,
+      "training_surrogate": 0.02983054891228676
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0012837934773415327,
+      "gradient_norm_metric": 0.0012687449343502522,
+      "gradient_norm_strength": 0.00019598974904511124,
+      "step": 120,
+      "training_surrogate": 0.029852671548724174,
+      "validation_error": 2.5011473469595258e-14,
+      "validation_hard": 0.02852783203127501,
+      "validation_leaders": 0.0950927734375
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0012666773982346058,
+      "gradient_norm_metric": 0.001254154951311648,
+      "gradient_norm_strength": 0.0001776709541445598,
+      "step": 121,
+      "training_surrogate": 0.029844477772712708
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001251996960490942,
+      "gradient_norm_metric": 0.0012409649789333344,
+      "gradient_norm_strength": 0.00016583866090513766,
+      "step": 122,
+      "training_surrogate": 0.02983684092760086
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0012507055653259158,
+      "gradient_norm_metric": 0.0012250113068148494,
+      "gradient_norm_strength": 0.00025221382384188473,
+      "step": 123,
+      "training_surrogate": 0.029819510877132416
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0012489308137446642,
+      "gradient_norm_metric": 0.0012120216852054,
+      "gradient_norm_strength": 0.0003013828827533871,
+      "step": 124,
+      "training_surrogate": 0.029834279790520668
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0012314202031120658,
+      "gradient_norm_metric": 0.0011976382229477167,
+      "gradient_norm_strength": 0.00028645843849517405,
+      "step": 125,
+      "training_surrogate": 0.02985171042382717
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001216558157466352,
+      "gradient_norm_metric": 0.0011853198520839214,
+      "gradient_norm_strength": 0.0002739170740824193,
+      "step": 126,
+      "training_surrogate": 0.0298469141125679
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0012027404736727476,
+      "gradient_norm_metric": 0.0011732548009604216,
+      "gradient_norm_strength": 0.0002646843786351383,
+      "step": 127,
+      "training_surrogate": 0.029855340719223022
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0011844339314848185,
+      "gradient_norm_metric": 0.0011543948203325272,
+      "gradient_norm_strength": 0.0002650589740369469,
+      "step": 128,
+      "training_surrogate": 0.02988348715007305
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001175450161099434,
+      "gradient_norm_metric": 0.001144808018580079,
+      "gradient_norm_strength": 0.00026664137840270996,
+      "step": 129,
+      "training_surrogate": 0.029864482581615448
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0011605750769376755,
+      "gradient_norm_metric": 0.001132190111093223,
+      "gradient_norm_strength": 0.0002551077923271805,
+      "step": 130,
+      "training_surrogate": 0.02986118383705616
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0011503881542012095,
+      "gradient_norm_metric": 0.0011222214670851827,
+      "gradient_norm_strength": 0.00025300588458776474,
+      "step": 131,
+      "training_surrogate": 0.02985893003642559
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001144865294918418,
+      "gradient_norm_metric": 0.0011125413002446294,
+      "gradient_norm_strength": 0.0002701265912037343,
+      "step": 132,
+      "training_surrogate": 0.029852967709302902
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0011413246393203735,
+      "gradient_norm_metric": 0.0011025619460269809,
+      "gradient_norm_strength": 0.00029492194880731404,
+      "step": 133,
+      "training_surrogate": 0.0298546701669693
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0011389869032427669,
+      "gradient_norm_metric": 0.0010928157716989517,
+      "gradient_norm_strength": 0.0003210059367120266,
+      "step": 134,
+      "training_surrogate": 0.029852133244276047
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0011343449587002397,
+      "gradient_norm_metric": 0.0010824095224961638,
+      "gradient_norm_strength": 0.00033930520294234157,
+      "step": 135,
+      "training_surrogate": 0.029851922765374184
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001127183553762734,
+      "gradient_norm_metric": 0.0010724910534918308,
+      "gradient_norm_strength": 0.00034685133141465485,
+      "step": 136,
+      "training_surrogate": 0.029849383980035782
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0011171794030815363,
+      "gradient_norm_metric": 0.0010634367354214191,
+      "gradient_norm_strength": 0.0003423333109822124,
+      "step": 137,
+      "training_surrogate": 0.029849208891391754
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0011043212143704295,
+      "gradient_norm_metric": 0.0010546463308855891,
+      "gradient_norm_strength": 0.00032748508965596557,
+      "step": 138,
+      "training_surrogate": 0.029845329001545906
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0010904112132266164,
+      "gradient_norm_metric": 0.00104626698885113,
+      "gradient_norm_strength": 0.00030711875297129154,
+      "step": 139,
+      "training_surrogate": 0.029845990240573883
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0010919416090473533,
+      "gradient_norm_metric": 0.0010361020686104894,
+      "gradient_norm_strength": 0.0003447157796472311,
+      "step": 140,
+      "training_surrogate": 0.02983281761407852,
+      "validation_error": 2.4589571440765574e-14,
+      "validation_hard": 0.028527832031274587,
+      "validation_leaders": 0.0950927734375
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0010794706176966429,
+      "gradient_norm_metric": 0.0010287517216056585,
+      "gradient_norm_strength": 0.00032699661096557975,
+      "step": 141,
+      "training_surrogate": 0.02983078733086586
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0010640611872076988,
+      "gradient_norm_metric": 0.0010210155742242932,
+      "gradient_norm_strength": 0.00029958877712488174,
+      "step": 142,
+      "training_surrogate": 0.02982580102980137
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0010499502532184124,
+      "gradient_norm_metric": 0.0010137640638276935,
+      "gradient_norm_strength": 0.000273272831691429,
+      "step": 143,
+      "training_surrogate": 0.029824990779161453
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0010423706844449043,
+      "gradient_norm_metric": 0.0010063658701255918,
+      "gradient_norm_strength": 0.0002715958980843425,
+      "step": 144,
+      "training_surrogate": 0.029834583401679993
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.001032036729156971,
+      "gradient_norm_metric": 0.0010009477846324444,
+      "gradient_norm_strength": 0.0002514023508410901,
+      "step": 145,
+      "training_surrogate": 0.029827943071722984
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0010229031322523952,
+      "gradient_norm_metric": 0.0009926186176016927,
+      "gradient_norm_strength": 0.0002470610779710114,
+      "step": 146,
+      "training_surrogate": 0.02983866259455681
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0010112826712429523,
+      "gradient_norm_metric": 0.0009852972580119967,
+      "gradient_norm_strength": 0.00022777600679546595,
+      "step": 147,
+      "training_surrogate": 0.029834412038326263
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0010013269493356347,
+      "gradient_norm_metric": 0.00097829126752913,
+      "gradient_norm_strength": 0.0002135460963472724,
+      "step": 148,
+      "training_surrogate": 0.029831349849700928
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009920902084559202,
+      "gradient_norm_metric": 0.0009706931305117905,
+      "gradient_norm_strength": 0.00020493353076744825,
+      "step": 149,
+      "training_surrogate": 0.029829835519194603
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009840857237577438,
+      "gradient_norm_metric": 0.0009640787611715496,
+      "gradient_norm_strength": 0.00019742557196877897,
+      "step": 150,
+      "training_surrogate": 0.029830731451511383
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009763342677615583,
+      "gradient_norm_metric": 0.0009570824913680553,
+      "gradient_norm_strength": 0.00019292914657853544,
+      "step": 151,
+      "training_surrogate": 0.029831411316990852
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009678909555077553,
+      "gradient_norm_metric": 0.0009491698001511395,
+      "gradient_norm_strength": 0.0001894453598652035,
+      "step": 152,
+      "training_surrogate": 0.029835667461156845
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009606481762602925,
+      "gradient_norm_metric": 0.0009424906456843019,
+      "gradient_norm_strength": 0.0001858933101175353,
+      "step": 153,
+      "training_surrogate": 0.029837872833013535
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009515765705145895,
+      "gradient_norm_metric": 0.0009343489655293524,
+      "gradient_norm_strength": 0.00018024974269792438,
+      "step": 154,
+      "training_surrogate": 0.029834972694516182
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009432109072804451,
+      "gradient_norm_metric": 0.000927031331229955,
+      "gradient_norm_strength": 0.00017395318718627095,
+      "step": 155,
+      "training_surrogate": 0.029837822541594505
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009531342657282948,
+      "gradient_norm_metric": 0.000920188263989985,
+      "gradient_norm_strength": 0.0002484319848008454,
+      "step": 156,
+      "training_surrogate": 0.029826544225215912
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009449411300010979,
+      "gradient_norm_metric": 0.0009129797690548003,
+      "gradient_norm_strength": 0.00024368353479076177,
+      "step": 157,
+      "training_surrogate": 0.029832081869244576
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009341732366010547,
+      "gradient_norm_metric": 0.0009049937361851335,
+      "gradient_norm_strength": 0.0002316592144779861,
+      "step": 158,
+      "training_surrogate": 0.029836397618055344
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009248743881471455,
+      "gradient_norm_metric": 0.0008984879241324961,
+      "gradient_norm_strength": 0.00021934455435257405,
+      "step": 159,
+      "training_surrogate": 0.029834942892193794
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009174972656182945,
+      "gradient_norm_metric": 0.0008927901508286595,
+      "gradient_norm_strength": 0.00021148737869225442,
+      "step": 160,
+      "training_surrogate": 0.029833121225237846,
+      "validation_error": 2.4520285839746067e-14,
+      "validation_hard": 0.02851562574508258,
+      "validation_leaders": 0.0950520858168602
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009097617585211992,
+      "gradient_norm_metric": 0.0008855627384036779,
+      "gradient_norm_strength": 0.00020843491074629128,
+      "step": 161,
+      "training_surrogate": 0.029850462451577187
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009044355247169733,
+      "gradient_norm_metric": 0.0008794228779152036,
+      "gradient_norm_strength": 0.0002112320507876575,
+      "step": 162,
+      "training_surrogate": 0.029844459146261215
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0009007300832308829,
+      "gradient_norm_metric": 0.0008737955940887332,
+      "gradient_norm_strength": 0.0002186227065976709,
+      "step": 163,
+      "training_surrogate": 0.029833246022462845
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008977158577181399,
+      "gradient_norm_metric": 0.0008686351357027888,
+      "gradient_norm_strength": 0.00022664241259917617,
+      "step": 164,
+      "training_surrogate": 0.02982143685221672
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008936994709074497,
+      "gradient_norm_metric": 0.000862105458509177,
+      "gradient_norm_strength": 0.0002355267497478053,
+      "step": 165,
+      "training_surrogate": 0.029823949560523033
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008899920503608882,
+      "gradient_norm_metric": 0.000856783939525485,
+      "gradient_norm_strength": 0.00024084679898805916,
+      "step": 166,
+      "training_surrogate": 0.029822256416082382
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008853656472638249,
+      "gradient_norm_metric": 0.0008516457164660096,
+      "gradient_norm_strength": 0.0002420162345515564,
+      "step": 167,
+      "training_surrogate": 0.029821623116731644
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008793887682259083,
+      "gradient_norm_metric": 0.0008459307719022036,
+      "gradient_norm_strength": 0.00024026178289204836,
+      "step": 168,
+      "training_surrogate": 0.02981727384030819
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008726206142455339,
+      "gradient_norm_metric": 0.0008406366687268019,
+      "gradient_norm_strength": 0.00023408707056660205,
+      "step": 169,
+      "training_surrogate": 0.029820391908288002
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008663572953082621,
+      "gradient_norm_metric": 0.0008353750454261899,
+      "gradient_norm_strength": 0.00022961596550885588,
+      "step": 170,
+      "training_surrogate": 0.02980712428689003
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008584996103309095,
+      "gradient_norm_metric": 0.0008305743103846908,
+      "gradient_norm_strength": 0.00021718180505558848,
+      "step": 171,
+      "training_surrogate": 0.02980339154601097
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008498079259879887,
+      "gradient_norm_metric": 0.0008251435938291252,
+      "gradient_norm_strength": 0.00020325240620877594,
+      "step": 172,
+      "training_surrogate": 0.02980712428689003
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008492892375215888,
+      "gradient_norm_metric": 0.0008195497212000191,
+      "gradient_norm_strength": 0.00022277893731370568,
+      "step": 173,
+      "training_surrogate": 0.02981390245258808
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008391490555368364,
+      "gradient_norm_metric": 0.0008132182992994785,
+      "gradient_norm_strength": 0.00020699533342849463,
+      "step": 174,
+      "training_surrogate": 0.029804203659296036
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008322090143337846,
+      "gradient_norm_metric": 0.0008096536621451378,
+      "gradient_norm_strength": 0.00019243895076215267,
+      "step": 175,
+      "training_surrogate": 0.029803944751620293
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008237802539952099,
+      "gradient_norm_metric": 0.0008031639736145735,
+      "gradient_norm_strength": 0.0001831435365602374,
+      "step": 176,
+      "training_surrogate": 0.02980724722146988
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008177128038369119,
+      "gradient_norm_metric": 0.0007988785509951413,
+      "gradient_norm_strength": 0.00017449152073822916,
+      "step": 177,
+      "training_surrogate": 0.029806163161993027
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000813330989331007,
+      "gradient_norm_metric": 0.0007958542555570602,
+      "gradient_norm_strength": 0.0001677000109339133,
+      "step": 178,
+      "training_surrogate": 0.02981746383011341
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008078668615780771,
+      "gradient_norm_metric": 0.0007913506706245244,
+      "gradient_norm_strength": 0.00016252063505817205,
+      "step": 179,
+      "training_surrogate": 0.029815686866641045
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0008119296398945153,
+      "gradient_norm_metric": 0.0007902447832748294,
+      "gradient_norm_strength": 0.00018639463814906776,
+      "step": 180,
+      "training_surrogate": 0.02980513498187065,
+      "validation_error": 2.4489353890578235e-14,
+      "validation_hard": 0.028533936291957548,
+      "validation_leaders": 0.0951131209731102
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000804687209893018,
+      "gradient_norm_metric": 0.0007846093503758311,
+      "gradient_norm_strength": 0.00017863279208540916,
+      "step": 181,
+      "training_surrogate": 0.02980859950184822
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007991481106728315,
+      "gradient_norm_metric": 0.0007802994805388153,
+      "gradient_norm_strength": 0.00017254117119591683,
+      "step": 182,
+      "training_surrogate": 0.02981581538915634
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007911178399808705,
+      "gradient_norm_metric": 0.0007738492568023503,
+      "gradient_norm_strength": 0.00016439211321994662,
+      "step": 183,
+      "training_surrogate": 0.02980715036392212
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007865118677727878,
+      "gradient_norm_metric": 0.0007703120354562998,
+      "gradient_norm_strength": 0.00015880913997534662,
+      "step": 184,
+      "training_surrogate": 0.02980424463748932
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007816710858605802,
+      "gradient_norm_metric": 0.0007664033910259604,
+      "gradient_norm_strength": 0.00015373867063317448,
+      "step": 185,
+      "training_surrogate": 0.02980647422373295
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000774931802880019,
+      "gradient_norm_metric": 0.0007601064862683415,
+      "gradient_norm_strength": 0.00015085584891494364,
+      "step": 186,
+      "training_surrogate": 0.029815901070833206
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007705280440859497,
+      "gradient_norm_metric": 0.0007564869010820985,
+      "gradient_norm_strength": 0.00014642745372839272,
+      "step": 187,
+      "training_surrogate": 0.029824774712324142
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007658728281967342,
+      "gradient_norm_metric": 0.0007527334382757545,
+      "gradient_norm_strength": 0.0001412570127286017,
+      "step": 188,
+      "training_surrogate": 0.029810532927513123
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007615552749484777,
+      "gradient_norm_metric": 0.0007487578550353646,
+      "gradient_norm_strength": 0.00013902563659939915,
+      "step": 189,
+      "training_surrogate": 0.02982403337955475
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007562183891423047,
+      "gradient_norm_metric": 0.0007438533357344568,
+      "gradient_norm_strength": 0.00013619290257338434,
+      "step": 190,
+      "training_surrogate": 0.02983202412724495
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007516314508393407,
+      "gradient_norm_metric": 0.0007397913723252714,
+      "gradient_norm_strength": 0.0001328856305917725,
+      "step": 191,
+      "training_surrogate": 0.02983585186302662
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000748051970731467,
+      "gradient_norm_metric": 0.0007367524667643011,
+      "gradient_norm_strength": 0.00012952850374858826,
+      "step": 192,
+      "training_surrogate": 0.02983037382364273
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007422495982609689,
+      "gradient_norm_metric": 0.0007314416579902172,
+      "gradient_norm_strength": 0.00012620456982403994,
+      "step": 193,
+      "training_surrogate": 0.0298447385430336
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007394232670776546,
+      "gradient_norm_metric": 0.0007286131149157882,
+      "gradient_norm_strength": 0.00012597496970556676,
+      "step": 194,
+      "training_surrogate": 0.02985578216612339
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007349218358285725,
+      "gradient_norm_metric": 0.0007242176216095686,
+      "gradient_norm_strength": 0.00012497587886173278,
+      "step": 195,
+      "training_surrogate": 0.029871594160795212
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007311460794880986,
+      "gradient_norm_metric": 0.000720919226296246,
+      "gradient_norm_strength": 0.00012186052481411025,
+      "step": 196,
+      "training_surrogate": 0.02987028658390045
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000727490580175072,
+      "gradient_norm_metric": 0.0007177434745244682,
+      "gradient_norm_strength": 0.00011868811270687729,
+      "step": 197,
+      "training_surrogate": 0.02986675687134266
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007238416583277285,
+      "gradient_norm_metric": 0.0007143603288568556,
+      "gradient_norm_strength": 0.0001167737427749671,
+      "step": 198,
+      "training_surrogate": 0.029863432049751282
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007202307460829616,
+      "gradient_norm_metric": 0.0007111385930329561,
+      "gradient_norm_strength": 0.0001140799795393832,
+      "step": 199,
+      "training_surrogate": 0.029862547293305397
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007164982380345464,
+      "gradient_norm_metric": 0.0007079077768139541,
+      "gradient_norm_strength": 0.00011061770055675879,
+      "step": 200,
+      "training_surrogate": 0.02986779250204563,
+      "validation_error": 2.4481159693846496e-14,
+      "validation_hard": 0.028552246838832538,
+      "validation_leaders": 0.0951741561293602
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007137611391954124,
+      "gradient_norm_metric": 0.0007052886649034917,
+      "gradient_norm_strength": 0.00010964868852170184,
+      "step": 201,
+      "training_surrogate": 0.029865171760320663
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007116278284229338,
+      "gradient_norm_metric": 0.0007034981390461326,
+      "gradient_norm_strength": 0.00010725925676524639,
+      "step": 202,
+      "training_surrogate": 0.029872383922338486
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007087852573022246,
+      "gradient_norm_metric": 0.000700969947502017,
+      "gradient_norm_strength": 0.00010496509639779106,
+      "step": 203,
+      "training_surrogate": 0.02987084351480007
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007048636907711625,
+      "gradient_norm_metric": 0.000697332201525569,
+      "gradient_norm_strength": 0.00010276489774696529,
+      "step": 204,
+      "training_surrogate": 0.02988581545650959
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0007028157124295831,
+      "gradient_norm_metric": 0.0006956644938327372,
+      "gradient_norm_strength": 0.0001000042466330342,
+      "step": 205,
+      "training_surrogate": 0.029879918321967125
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006995085277594626,
+      "gradient_norm_metric": 0.000692643690854311,
+      "gradient_norm_strength": 9.775954094948247e-05,
+      "step": 206,
+      "training_surrogate": 0.029880350455641747
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006950378883630037,
+      "gradient_norm_metric": 0.0006883970927447081,
+      "gradient_norm_strength": 9.584934741724283e-05,
+      "step": 207,
+      "training_surrogate": 0.029885198920965195
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006918828003108501,
+      "gradient_norm_metric": 0.0006855251849628985,
+      "gradient_norm_strength": 9.357887756777927e-05,
+      "step": 208,
+      "training_surrogate": 0.029886193573474884
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006888115894980729,
+      "gradient_norm_metric": 0.0006827097968198359,
+      "gradient_norm_strength": 9.148097160505131e-05,
+      "step": 209,
+      "training_surrogate": 0.02988673746585846
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006912369863130152,
+      "gradient_norm_metric": 0.0006800225819461048,
+      "gradient_norm_strength": 0.0001240075653186068,
+      "step": 210,
+      "training_surrogate": 0.02988510951399803
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006950882961973548,
+      "gradient_norm_metric": 0.0006775155197829008,
+      "gradient_norm_strength": 0.0001553075562696904,
+      "step": 211,
+      "training_surrogate": 0.02988249436020851
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006917964201420546,
+      "gradient_norm_metric": 0.0006743031553924084,
+      "gradient_norm_strength": 0.00015458837151527405,
+      "step": 212,
+      "training_surrogate": 0.029880207031965256
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006864105234853923,
+      "gradient_norm_metric": 0.0006711515597999096,
+      "gradient_norm_strength": 0.0001439271291019395,
+      "step": 213,
+      "training_surrogate": 0.02987818419933319
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006834379164502025,
+      "gradient_norm_metric": 0.0006688616704195738,
+      "gradient_norm_strength": 0.00014039746019989252,
+      "step": 214,
+      "training_surrogate": 0.029876843094825745
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006816525128670037,
+      "gradient_norm_metric": 0.0006676156190223992,
+      "gradient_norm_strength": 0.0001376208965666592,
+      "step": 215,
+      "training_surrogate": 0.029882919043302536
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006774230278097093,
+      "gradient_norm_metric": 0.00066535291261971,
+      "gradient_norm_strength": 0.0001273084053536877,
+      "step": 216,
+      "training_surrogate": 0.029884198680520058
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006727831205353141,
+      "gradient_norm_metric": 0.0006627573748119175,
+      "gradient_norm_strength": 0.00011571403592824936,
+      "step": 217,
+      "training_surrogate": 0.02988799661397934
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006678479840047657,
+      "gradient_norm_metric": 0.0006582506466656923,
+      "gradient_norm_strength": 0.00011281411570962518,
+      "step": 218,
+      "training_surrogate": 0.02989768609404564
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006629523122683167,
+      "gradient_norm_metric": 0.0006546869990415871,
+      "gradient_norm_strength": 0.00010435849981149659,
+      "step": 219,
+      "training_surrogate": 0.02990366704761982
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006687206332571805,
+      "gradient_norm_metric": 0.0006536910659633577,
+      "gradient_norm_strength": 0.00014097955136094242,
+      "step": 220,
+      "training_surrogate": 0.029900826513767242,
+      "validation_error": 2.4481159693846496e-14,
+      "validation_hard": 0.02851562574508254,
+      "validation_leaders": 0.0950520858168602
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006637595943175256,
+      "gradient_norm_metric": 0.0006512285908684134,
+      "gradient_norm_strength": 0.00012836696987506002,
+      "step": 221,
+      "training_surrogate": 0.029905999079346657
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006587148527614772,
+      "gradient_norm_metric": 0.0006487150094471872,
+      "gradient_norm_strength": 0.00011434213229222223,
+      "step": 222,
+      "training_surrogate": 0.029905421659350395
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006529500824399292,
+      "gradient_norm_metric": 0.0006455753464251757,
+      "gradient_norm_strength": 9.785850124899298e-05,
+      "step": 223,
+      "training_surrogate": 0.029908141121268272
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006497650756500661,
+      "gradient_norm_metric": 0.0006438427953980863,
+      "gradient_norm_strength": 8.752772555453703e-05,
+      "step": 224,
+      "training_surrogate": 0.02991459146142006
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006480508600361645,
+      "gradient_norm_metric": 0.0006430261419154704,
+      "gradient_norm_strength": 8.054359204834327e-05,
+      "step": 225,
+      "training_surrogate": 0.029925771057605743
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00064484728500247,
+      "gradient_norm_metric": 0.0006404939340427518,
+      "gradient_norm_strength": 7.480337080778554e-05,
+      "step": 226,
+      "training_surrogate": 0.02992837503552437
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000638843746855855,
+      "gradient_norm_metric": 0.0006347274174913764,
+      "gradient_norm_strength": 7.240493141580373e-05,
+      "step": 227,
+      "training_surrogate": 0.02993532456457615
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006363150896504521,
+      "gradient_norm_metric": 0.0006323832203634083,
+      "gradient_norm_strength": 7.062841905280948e-05,
+      "step": 228,
+      "training_surrogate": 0.029936635866761208
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006336063961498439,
+      "gradient_norm_metric": 0.0006297139916568995,
+      "gradient_norm_strength": 7.012367859715596e-05,
+      "step": 229,
+      "training_surrogate": 0.02994006685912609
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006312234327197075,
+      "gradient_norm_metric": 0.0006273508188314736,
+      "gradient_norm_strength": 6.981399928918108e-05,
+      "step": 230,
+      "training_surrogate": 0.029939645901322365
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006288830772973597,
+      "gradient_norm_metric": 0.0006250108126550913,
+      "gradient_norm_strength": 6.968086381675676e-05,
+      "step": 231,
+      "training_surrogate": 0.02993892878293991
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006261874223127961,
+      "gradient_norm_metric": 0.00062234589131549,
+      "gradient_norm_strength": 6.925544585101306e-05,
+      "step": 232,
+      "training_surrogate": 0.029934706166386604
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006238259375095367,
+      "gradient_norm_metric": 0.000620045408140868,
+      "gradient_norm_strength": 6.857468542875722e-05,
+      "step": 233,
+      "training_surrogate": 0.029933754354715347
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006214826134964824,
+      "gradient_norm_metric": 0.0006178191397339106,
+      "gradient_norm_strength": 6.738052616128698e-05,
+      "step": 234,
+      "training_surrogate": 0.02993307262659073
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006189980776980519,
+      "gradient_norm_metric": 0.0006154999136924744,
+      "gradient_norm_strength": 6.571483390871435e-05,
+      "step": 235,
+      "training_surrogate": 0.029932374134659767
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006166782113723457,
+      "gradient_norm_metric": 0.0006133434944786131,
+      "gradient_norm_strength": 6.404526357073337e-05,
+      "step": 236,
+      "training_surrogate": 0.029931476339697838
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006144670769572258,
+      "gradient_norm_metric": 0.000611273106187582,
+      "gradient_norm_strength": 6.25698157818988e-05,
+      "step": 237,
+      "training_surrogate": 0.029930708929896355
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006122472696006298,
+      "gradient_norm_metric": 0.0006092059193179011,
+      "gradient_norm_strength": 6.094983473303728e-05,
+      "step": 238,
+      "training_surrogate": 0.02993006259202957
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006100428872741759,
+      "gradient_norm_metric": 0.0006071337847970426,
+      "gradient_norm_strength": 5.9505509852897376e-05,
+      "step": 239,
+      "training_surrogate": 0.029929786920547485
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006091276300139725,
+      "gradient_norm_metric": 0.0006063440814614296,
+      "gradient_norm_strength": 5.8166635426459834e-05,
+      "step": 240,
+      "training_surrogate": 0.029935814440250397,
+      "validation_error": 2.4911410079404318e-14,
+      "validation_hard": 0.02852173000576603,
+      "validation_leaders": 0.0950724333524704
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006072192918509245,
+      "gradient_norm_metric": 0.0006045072805136442,
+      "gradient_norm_strength": 5.732518548029475e-05,
+      "step": 241,
+      "training_surrogate": 0.02993357926607132
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006052728276699781,
+      "gradient_norm_metric": 0.0006025987677276134,
+      "gradient_norm_strength": 5.6832173868315294e-05,
+      "step": 242,
+      "training_surrogate": 0.029932724311947823
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0006034039543010294,
+      "gradient_norm_metric": 0.0006007388001307845,
+      "gradient_norm_strength": 5.6650154874660075e-05,
+      "step": 243,
+      "training_surrogate": 0.02993241511285305
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000601536245085299,
+      "gradient_norm_metric": 0.000598837505094707,
+      "gradient_norm_strength": 5.691675687558018e-05,
+      "step": 244,
+      "training_surrogate": 0.029931841418147087
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005997538683004677,
+      "gradient_norm_metric": 0.0005969981430098414,
+      "gradient_norm_strength": 5.742776920669712e-05,
+      "step": 245,
+      "training_surrogate": 0.029931267723441124
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005981533322483301,
+      "gradient_norm_metric": 0.0005951854982413352,
+      "gradient_norm_strength": 5.951177081442438e-05,
+      "step": 246,
+      "training_surrogate": 0.02992924675345421
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005962813156656921,
+      "gradient_norm_metric": 0.0005932676140218973,
+      "gradient_norm_strength": 5.9874302678508684e-05,
+      "step": 247,
+      "training_surrogate": 0.029928823933005333
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005945828161202371,
+      "gradient_norm_metric": 0.0005914869834668934,
+      "gradient_norm_strength": 6.059599036234431e-05,
+      "step": 248,
+      "training_surrogate": 0.02992674708366394
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005927347810938954,
+      "gradient_norm_metric": 0.0005895723006688058,
+      "gradient_norm_strength": 6.114751886343583e-05,
+      "step": 249,
+      "training_surrogate": 0.02992480807006359
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005945690209046006,
+      "gradient_norm_metric": 0.0005908276070840657,
+      "gradient_norm_strength": 6.659638893324882e-05,
+      "step": 250,
+      "training_surrogate": 0.02992166578769684
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000591998512391001,
+      "gradient_norm_metric": 0.0005882004043087363,
+      "gradient_norm_strength": 6.695197953376919e-05,
+      "step": 251,
+      "training_surrogate": 0.02991408482193947
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005901635158807039,
+      "gradient_norm_metric": 0.000586429494433105,
+      "gradient_norm_strength": 6.628302799072117e-05,
+      "step": 252,
+      "training_surrogate": 0.029913943260908127
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000588132010307163,
+      "gradient_norm_metric": 0.0005844783154316247,
+      "gradient_norm_strength": 6.54550312901847e-05,
+      "step": 253,
+      "training_surrogate": 0.02991032600402832
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005854084738530219,
+      "gradient_norm_metric": 0.0005818948848173022,
+      "gradient_norm_strength": 6.404226587619632e-05,
+      "step": 254,
+      "training_surrogate": 0.029914436861872673
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005846706335432827,
+      "gradient_norm_metric": 0.0005812638555653393,
+      "gradient_norm_strength": 6.302464316831902e-05,
+      "step": 255,
+      "training_surrogate": 0.029912766069173813
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000581087835598737,
+      "gradient_norm_metric": 0.0005777172045782208,
+      "gradient_norm_strength": 6.249761645449325e-05,
+      "step": 256,
+      "training_surrogate": 0.029919637367129326
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000578937353566289,
+      "gradient_norm_metric": 0.0005758099723607302,
+      "gradient_norm_strength": 6.009415301377885e-05,
+      "step": 257,
+      "training_surrogate": 0.029925093054771423
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005771523574367166,
+      "gradient_norm_metric": 0.0005742351058870554,
+      "gradient_norm_strength": 5.7955818192567676e-05,
+      "step": 258,
+      "training_surrogate": 0.02992459200322628
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005757542094215751,
+      "gradient_norm_metric": 0.0005730697303079069,
+      "gradient_norm_strength": 5.553404844249599e-05,
+      "step": 259,
+      "training_surrogate": 0.02992335334420204
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00057398178614676,
+      "gradient_norm_metric": 0.0005714628496207297,
+      "gradient_norm_strength": 5.371491351979785e-05,
+      "step": 260,
+      "training_surrogate": 0.02992713823914528,
+      "validation_error": 2.4911410079404318e-14,
+      "validation_hard": 0.02852173000576603,
+      "validation_leaders": 0.0950724333524704
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005723416688852012,
+      "gradient_norm_metric": 0.0005699099274352193,
+      "gradient_norm_strength": 5.270359542919323e-05,
+      "step": 261,
+      "training_surrogate": 0.029924847185611725
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005715230363421142,
+      "gradient_norm_metric": 0.0005691460683010519,
+      "gradient_norm_strength": 5.20707035320811e-05,
+      "step": 262,
+      "training_surrogate": 0.02992135100066662
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005698841996490955,
+      "gradient_norm_metric": 0.0005676710861735046,
+      "gradient_norm_strength": 5.017544754082337e-05,
+      "step": 263,
+      "training_surrogate": 0.02992103062570095
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005681185866706073,
+      "gradient_norm_metric": 0.0005660760798491538,
+      "gradient_norm_strength": 4.813111445400864e-05,
+      "step": 264,
+      "training_surrogate": 0.029922960326075554
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005666440702043474,
+      "gradient_norm_metric": 0.0005647276411764324,
+      "gradient_norm_strength": 4.656393139157444e-05,
+      "step": 265,
+      "training_surrogate": 0.029922276735305786
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005649981321766973,
+      "gradient_norm_metric": 0.0005631938111037016,
+      "gradient_norm_strength": 4.5118300477042794e-05,
+      "step": 266,
+      "training_surrogate": 0.029921861365437508
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005622644675895572,
+      "gradient_norm_metric": 0.000560635351575911,
+      "gradient_norm_strength": 4.2771207517944276e-05,
+      "step": 267,
+      "training_surrogate": 0.02992054633796215
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005607894854620099,
+      "gradient_norm_metric": 0.0005592349916696548,
+      "gradient_norm_strength": 4.172625267528929e-05,
+      "step": 268,
+      "training_surrogate": 0.0299186110496521
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000559337146114558,
+      "gradient_norm_metric": 0.0005578463897109032,
+      "gradient_norm_strength": 4.080964208696969e-05,
+      "step": 269,
+      "training_surrogate": 0.02991858869791031
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005580267170444131,
+      "gradient_norm_metric": 0.0005566031322814524,
+      "gradient_norm_strength": 3.983477290603332e-05,
+      "step": 270,
+      "training_surrogate": 0.029924660921096802
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000556417740881443,
+      "gradient_norm_metric": 0.0005550275673158467,
+      "gradient_norm_strength": 3.9307600673055276e-05,
+      "step": 271,
+      "training_surrogate": 0.029919572174549103
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005546928150579333,
+      "gradient_norm_metric": 0.0005533472285605967,
+      "gradient_norm_strength": 3.861275399685837e-05,
+      "step": 272,
+      "training_surrogate": 0.029926888644695282
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005534988595172763,
+      "gradient_norm_metric": 0.0005521930870600045,
+      "gradient_norm_strength": 3.799733894993551e-05,
+      "step": 273,
+      "training_surrogate": 0.02992779016494751
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005522898864001036,
+      "gradient_norm_metric": 0.0005510210758075118,
+      "gradient_norm_strength": 3.74151932192035e-05,
+      "step": 274,
+      "training_surrogate": 0.029927410185337067
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005507158348336816,
+      "gradient_norm_metric": 0.0005495158839039505,
+      "gradient_norm_strength": 3.6334724427433684e-05,
+      "step": 275,
+      "training_surrogate": 0.029928728938102722
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005495391669683158,
+      "gradient_norm_metric": 0.000548367272131145,
+      "gradient_norm_strength": 3.586982347769663e-05,
+      "step": 276,
+      "training_surrogate": 0.029926836490631104
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005476136575452983,
+      "gradient_norm_metric": 0.000546519469935447,
+      "gradient_norm_strength": 3.460073276073672e-05,
+      "step": 277,
+      "training_surrogate": 0.029928892850875854
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005460226093418896,
+      "gradient_norm_metric": 0.000544979702681303,
+      "gradient_norm_strength": 3.373137951712124e-05,
+      "step": 278,
+      "training_surrogate": 0.029930299147963524
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005448500742204487,
+      "gradient_norm_metric": 0.0005438306252472103,
+      "gradient_norm_strength": 3.331362677272409e-05,
+      "step": 279,
+      "training_surrogate": 0.029929451644420624
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005438463413156569,
+      "gradient_norm_metric": 0.0005428679869510233,
+      "gradient_norm_strength": 3.260728044551797e-05,
+      "step": 280,
+      "training_surrogate": 0.029933329671621323,
+      "validation_error": 2.4911410079404318e-14,
+      "validation_hard": 0.02852173000576603,
+      "validation_leaders": 0.0950724333524704
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005426793359220028,
+      "gradient_norm_metric": 0.0005417204229161143,
+      "gradient_norm_strength": 3.224640022381209e-05,
+      "step": 281,
+      "training_surrogate": 0.029933005571365356
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005415118066594005,
+      "gradient_norm_metric": 0.000540583860129118,
+      "gradient_norm_strength": 3.1688367016613483e-05,
+      "step": 282,
+      "training_surrogate": 0.029932739213109016
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005403022514656186,
+      "gradient_norm_metric": 0.0005393936880864203,
+      "gradient_norm_strength": 3.132017081952654e-05,
+      "step": 283,
+      "training_surrogate": 0.02993185631930828
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005391789600253105,
+      "gradient_norm_metric": 0.0005382826784625649,
+      "gradient_norm_strength": 3.107572047156282e-05,
+      "step": 284,
+      "training_surrogate": 0.029931532219052315
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005379905924201012,
+      "gradient_norm_metric": 0.0005371050792746246,
+      "gradient_norm_strength": 3.085489879595116e-05,
+      "step": 285,
+      "training_surrogate": 0.029931263998150826
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005370111321099102,
+      "gradient_norm_metric": 0.0005361131625249982,
+      "gradient_norm_strength": 3.104211646132171e-05,
+      "step": 286,
+      "training_surrogate": 0.029927857220172882
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005359090864658356,
+      "gradient_norm_metric": 0.0005350147839635611,
+      "gradient_norm_strength": 3.094777639489621e-05,
+      "step": 287,
+      "training_surrogate": 0.029927538707852364
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005348005215637386,
+      "gradient_norm_metric": 0.0005339093622751534,
+      "gradient_norm_strength": 3.086134893237613e-05,
+      "step": 288,
+      "training_surrogate": 0.029927225783467293
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005336637841537595,
+      "gradient_norm_metric": 0.0005327734397724271,
+      "gradient_norm_strength": 3.0814073397777975e-05,
+      "step": 289,
+      "training_surrogate": 0.029926901683211327
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005322006181813776,
+      "gradient_norm_metric": 0.0005311598652042449,
+      "gradient_norm_strength": 3.326716250739992e-05,
+      "step": 290,
+      "training_surrogate": 0.02993425913155079
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005311404820531607,
+      "gradient_norm_metric": 0.0005300985649228096,
+      "gradient_norm_strength": 3.325244688312523e-05,
+      "step": 291,
+      "training_surrogate": 0.029933955520391464
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005300445482134819,
+      "gradient_norm_metric": 0.0005290071712806821,
+      "gradient_norm_strength": 3.314557034173049e-05,
+      "step": 292,
+      "training_surrogate": 0.02993280254304409
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005290574626997113,
+      "gradient_norm_metric": 0.0005280227633193135,
+      "gradient_norm_strength": 3.307254519313574e-05,
+      "step": 293,
+      "training_surrogate": 0.02993251383304596
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005277990712784231,
+      "gradient_norm_metric": 0.0005268589011393487,
+      "gradient_norm_strength": 3.1488620152231306e-05,
+      "step": 294,
+      "training_surrogate": 0.029932191595435143
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000526785443071276,
+      "gradient_norm_metric": 0.0005258556338958442,
+      "gradient_norm_strength": 3.1284849683288485e-05,
+      "step": 295,
+      "training_surrogate": 0.029931655153632164
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005257472512312233,
+      "gradient_norm_metric": 0.0005248322268016636,
+      "gradient_norm_strength": 3.1004983611637726e-05,
+      "step": 296,
+      "training_surrogate": 0.02993142418563366
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005247489898465574,
+      "gradient_norm_metric": 0.0005238432786427438,
+      "gradient_norm_strength": 3.0817664082860574e-05,
+      "step": 297,
+      "training_surrogate": 0.029931144788861275
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005237400182522833,
+      "gradient_norm_metric": 0.0005228439695201814,
+      "gradient_norm_strength": 3.0623687052866444e-05,
+      "step": 298,
+      "training_surrogate": 0.029930884018540382
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005227599176578224,
+      "gradient_norm_metric": 0.0005218746373429894,
+      "gradient_norm_strength": 3.0410237741307355e-05,
+      "step": 299,
+      "training_surrogate": 0.029930612072348595
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005220954772084951,
+      "gradient_norm_metric": 0.0005212257383391261,
+      "gradient_norm_strength": 3.012343768205028e-05,
+      "step": 300,
+      "training_surrogate": 0.029933972284197807,
+      "validation_error": 2.4911410079404318e-14,
+      "validation_hard": 0.02851562574508297,
+      "validation_leaders": 0.0950520858168602
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005211493116803467,
+      "gradient_norm_metric": 0.0005202920292504132,
+      "gradient_norm_strength": 2.9879405701649375e-05,
+      "step": 301,
+      "training_surrogate": 0.029933713376522064
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005201861495152116,
+      "gradient_norm_metric": 0.0005193413235247135,
+      "gradient_norm_strength": 2.9634678867296316e-05,
+      "step": 302,
+      "training_surrogate": 0.029933450743556023
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005191017990000546,
+      "gradient_norm_metric": 0.0005182676250115037,
+      "gradient_norm_strength": 2.9416447432595305e-05,
+      "step": 303,
+      "training_surrogate": 0.029931670054793358
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005181814194656909,
+      "gradient_norm_metric": 0.0005173595272935927,
+      "gradient_norm_strength": 2.9173741495469585e-05,
+      "step": 304,
+      "training_surrogate": 0.029931288212537766
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005170019576326013,
+      "gradient_norm_metric": 0.0005162087618373334,
+      "gradient_norm_strength": 2.862776818801649e-05,
+      "step": 305,
+      "training_surrogate": 0.029931562021374702
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005161009612493217,
+      "gradient_norm_metric": 0.0005153205711394548,
+      "gradient_norm_strength": 2.8370926884235814e-05,
+      "step": 306,
+      "training_surrogate": 0.029931319877505302
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005152102094143629,
+      "gradient_norm_metric": 0.0005144422175362706,
+      "gradient_norm_strength": 2.8120248316554353e-05,
+      "step": 307,
+      "training_surrogate": 0.02993106283247471
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005143447779119015,
+      "gradient_norm_metric": 0.0005135888350196183,
+      "gradient_norm_strength": 2.7876178137375973e-05,
+      "step": 308,
+      "training_surrogate": 0.029930828139185905
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005134055390954018,
+      "gradient_norm_metric": 0.0005125647876411676,
+      "gradient_norm_strength": 2.9369935873546638e-05,
+      "step": 309,
+      "training_surrogate": 0.029926370829343796
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005125763709656894,
+      "gradient_norm_metric": 0.0005117498221807182,
+      "gradient_norm_strength": 2.9096792786731385e-05,
+      "step": 310,
+      "training_surrogate": 0.02992614172399044
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005117381224408746,
+      "gradient_norm_metric": 0.0005109287449158728,
+      "gradient_norm_strength": 2.877078986784909e-05,
+      "step": 311,
+      "training_surrogate": 0.029925920069217682
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000510853307787329,
+      "gradient_norm_metric": 0.0005100612761452794,
+      "gradient_norm_strength": 2.8436288630473427e-05,
+      "step": 312,
+      "training_surrogate": 0.029925687238574028
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005100587150081992,
+      "gradient_norm_metric": 0.0005092844949103892,
+      "gradient_norm_strength": 2.8093028959119692e-05,
+      "step": 313,
+      "training_surrogate": 0.02992546372115612
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005093152867630124,
+      "gradient_norm_metric": 0.0005086411838419735,
+      "gradient_norm_strength": 2.6195304599241354e-05,
+      "step": 314,
+      "training_surrogate": 0.029929665848612785
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005085249431431293,
+      "gradient_norm_metric": 0.000507867312990129,
+      "gradient_norm_strength": 2.5853119950625114e-05,
+      "step": 315,
+      "training_surrogate": 0.029929636046290398
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005077114328742027,
+      "gradient_norm_metric": 0.0005070652114227414,
+      "gradient_norm_strength": 2.560787288530264e-05,
+      "step": 316,
+      "training_surrogate": 0.02992940880358219
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005069706821814179,
+      "gradient_norm_metric": 0.000506336335092783,
+      "gradient_norm_strength": 2.535342900955584e-05,
+      "step": 317,
+      "training_surrogate": 0.029929209500551224
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005062449490651488,
+      "gradient_norm_metric": 0.000505620613694191,
+      "gradient_norm_strength": 2.513432082196232e-05,
+      "step": 318,
+      "training_surrogate": 0.029929008334875107
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005053264321759343,
+      "gradient_norm_metric": 0.0005047149606980383,
+      "gradient_norm_strength": 2.4851595298969187e-05,
+      "step": 319,
+      "training_surrogate": 0.029933352023363113
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005045923171564937,
+      "gradient_norm_metric": 0.000503992778249085,
+      "gradient_norm_strength": 2.4590837711002678e-05,
+      "step": 320,
+      "training_surrogate": 0.029934080317616463,
+      "validation_error": 2.4911410079404318e-14,
+      "validation_hard": 0.02851562574508297,
+      "validation_leaders": 0.0950520858168602
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000503323448356241,
+      "gradient_norm_metric": 0.0005027722800150514,
+      "gradient_norm_strength": 2.3548711396870203e-05,
+      "step": 321,
+      "training_surrogate": 0.029937323182821274
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005025862483307719,
+      "gradient_norm_metric": 0.0005020429962314665,
+      "gradient_norm_strength": 2.3361615603789687e-05,
+      "step": 322,
+      "training_surrogate": 0.029935596510767937
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005018772790208459,
+      "gradient_norm_metric": 0.0005013409536331892,
+      "gradient_norm_strength": 2.3195389076136053e-05,
+      "step": 323,
+      "training_surrogate": 0.02993539720773697
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00050119444495067,
+      "gradient_norm_metric": 0.0005006645224057138,
+      "gradient_norm_strength": 2.3041478925733827e-05,
+      "step": 324,
+      "training_surrogate": 0.02993520349264145
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0005004944978281856,
+      "gradient_norm_metric": 0.0004999709781259298,
+      "gradient_norm_strength": 2.288550604134798e-05,
+      "step": 325,
+      "training_surrogate": 0.029935019090771675
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004998091026209295,
+      "gradient_norm_metric": 0.0004992911708541214,
+      "gradient_norm_strength": 2.2747533876099624e-05,
+      "step": 326,
+      "training_surrogate": 0.029934827238321304
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004990603192709386,
+      "gradient_norm_metric": 0.0004985541454516351,
+      "gradient_norm_strength": 2.247121483378578e-05,
+      "step": 327,
+      "training_surrogate": 0.029934169724583626
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004984085098840296,
+      "gradient_norm_metric": 0.0004979077493771911,
+      "gradient_norm_strength": 2.233658051409293e-05,
+      "step": 328,
+      "training_surrogate": 0.029933983460068703
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004975831834599376,
+      "gradient_norm_metric": 0.0004970749141648412,
+      "gradient_norm_strength": 2.2484042347059585e-05,
+      "step": 329,
+      "training_surrogate": 0.029934152960777283
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004969509318470955,
+      "gradient_norm_metric": 0.0004964469117112458,
+      "gradient_norm_strength": 2.2376161723514087e-05,
+      "step": 330,
+      "training_surrogate": 0.029933976009488106
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004963023238815367,
+      "gradient_norm_metric": 0.0004958026111125946,
+      "gradient_norm_strength": 2.2266276573645882e-05,
+      "step": 331,
+      "training_surrogate": 0.029933791607618332
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004951442824676633,
+      "gradient_norm_metric": 0.0004946927074342966,
+      "gradient_norm_strength": 2.1142004698049277e-05,
+      "step": 332,
+      "training_surrogate": 0.029935458675026894
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004945319378748536,
+      "gradient_norm_metric": 0.0004940842627547681,
+      "gradient_norm_strength": 2.1037290935055353e-05,
+      "step": 333,
+      "training_surrogate": 0.029935283586382866
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004939308855682611,
+      "gradient_norm_metric": 0.0004934867029078305,
+      "gradient_norm_strength": 2.0942785340594128e-05,
+      "step": 334,
+      "training_surrogate": 0.029933588579297066
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000493320869281888,
+      "gradient_norm_metric": 0.0004928805865347385,
+      "gradient_norm_strength": 2.0837178453803062e-05,
+      "step": 335,
+      "training_surrogate": 0.029933419078588486
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004927011905238032,
+      "gradient_norm_metric": 0.0004922637017443776,
+      "gradient_norm_strength": 2.075789416267071e-05,
+      "step": 336,
+      "training_surrogate": 0.029933251440525055
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004920908831991255,
+      "gradient_norm_metric": 0.0004916568868793547,
+      "gradient_norm_strength": 2.066232445940841e-05,
+      "step": 337,
+      "training_surrogate": 0.029933083802461624
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004915140452794731,
+      "gradient_norm_metric": 0.0004910831339657307,
+      "gradient_norm_strength": 2.0576586393872276e-05,
+      "step": 338,
+      "training_surrogate": 0.02993292547762394
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004907029797323048,
+      "gradient_norm_metric": 0.0004902788205072284,
+      "gradient_norm_strength": 2.0398752894834615e-05,
+      "step": 339,
+      "training_surrogate": 0.029932774603366852
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004901156644336879,
+      "gradient_norm_metric": 0.000489694532006979,
+      "gradient_norm_strength": 2.03136914933566e-05,
+      "step": 340,
+      "training_surrogate": 0.029932616278529167,
+      "validation_error": 2.4911410079404318e-14,
+      "validation_hard": 0.02851562574508297,
+      "validation_leaders": 0.0950520858168602
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004893745644949377,
+      "gradient_norm_metric": 0.0004889508709311485,
+      "gradient_norm_strength": 2.0359924747026525e-05,
+      "step": 341,
+      "training_surrogate": 0.029932714998722076
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004888011608272791,
+      "gradient_norm_metric": 0.0004883844521827996,
+      "gradient_norm_strength": 2.0180053979856893e-05,
+      "step": 342,
+      "training_surrogate": 0.0299274530261755
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00048820878146216273,
+      "gradient_norm_metric": 0.00048780522774904966,
+      "gradient_norm_strength": 1.984640402952209e-05,
+      "step": 343,
+      "training_surrogate": 0.02992749586701393
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004873131401836872,
+      "gradient_norm_metric": 0.00048691872507333755,
+      "gradient_norm_strength": 1.960235385922715e-05,
+      "step": 344,
+      "training_surrogate": 0.029932068660855293
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00048674907884560525,
+      "gradient_norm_metric": 0.00048635705024935305,
+      "gradient_norm_strength": 1.953130413312465e-05,
+      "step": 345,
+      "training_surrogate": 0.029931912198662758
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004862313508056104,
+      "gradient_norm_metric": 0.0004858423490077257,
+      "gradient_norm_strength": 1.944565519806929e-05,
+      "step": 346,
+      "training_surrogate": 0.029931768774986267
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00048569421051070094,
+      "gradient_norm_metric": 0.0004853078571613878,
+      "gradient_norm_strength": 1.9368628272786736e-05,
+      "step": 347,
+      "training_surrogate": 0.029931625351309776
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004851378907915205,
+      "gradient_norm_metric": 0.00048475462244823575,
+      "gradient_norm_strength": 1.9280583728686906e-05,
+      "step": 348,
+      "training_surrogate": 0.029931476339697838
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00048465162399224937,
+      "gradient_norm_metric": 0.0004842708876822144,
+      "gradient_norm_strength": 1.9207272998755798e-05,
+      "step": 349,
+      "training_surrogate": 0.029931340366601944
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00048426620196551085,
+      "gradient_norm_metric": 0.0004838865133933723,
+      "gradient_norm_strength": 1.9173245163983665e-05,
+      "step": 350,
+      "training_surrogate": 0.02993110567331314
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00048373956815339625,
+      "gradient_norm_metric": 0.00048336246982216835,
+      "gradient_norm_strength": 1.9096980395261198e-05,
+      "step": 351,
+      "training_surrogate": 0.0299309603869915
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000483187468489632,
+      "gradient_norm_metric": 0.0004828131350222975,
+      "gradient_norm_strength": 1.9015853467863053e-05,
+      "step": 352,
+      "training_surrogate": 0.029930830001831055
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00048269404214806855,
+      "gradient_norm_metric": 0.00048232192057184875,
+      "gradient_norm_strength": 1.8949724108097143e-05,
+      "step": 353,
+      "training_surrogate": 0.029930690303444862
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004821776528842747,
+      "gradient_norm_metric": 0.0004818080924451351,
+      "gradient_norm_strength": 1.8874208763008937e-05,
+      "step": 354,
+      "training_surrogate": 0.02993055060505867
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004817176959477365,
+      "gradient_norm_metric": 0.0004813504929188639,
+      "gradient_norm_strength": 1.8805065337801352e-05,
+      "step": 355,
+      "training_surrogate": 0.029930423945188522
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004812111728824675,
+      "gradient_norm_metric": 0.0004808467929251492,
+      "gradient_norm_strength": 1.8723043467616662e-05,
+      "step": 356,
+      "training_surrogate": 0.029930291697382927
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00048073750804178417,
+      "gradient_norm_metric": 0.00048037595115602016,
+      "gradient_norm_strength": 1.8640903363120742e-05,
+      "step": 357,
+      "training_surrogate": 0.029930192977190018
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00048028770834207535,
+      "gradient_norm_metric": 0.00047993031330406666,
+      "gradient_norm_strength": 1.8525421182857826e-05,
+      "step": 358,
+      "training_surrogate": 0.02992977201938629
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00048000397509895265,
+      "gradient_norm_metric": 0.0004796480934601277,
+      "gradient_norm_strength": 1.8479964637663215e-05,
+      "step": 359,
+      "training_surrogate": 0.029929550364613533
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000479526148410514,
+      "gradient_norm_metric": 0.00047917276970110834,
+      "gradient_norm_strength": 1.840609184000641e-05,
+      "step": 360,
+      "training_surrogate": 0.029929425567388535,
+      "validation_error": 2.4911410079404318e-14,
+      "validation_hard": 0.02851562574508297,
+      "validation_leaders": 0.0950520858168602
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000479083537356928,
+      "gradient_norm_metric": 0.00047873263247311115,
+      "gradient_norm_strength": 1.833315400290303e-05,
+      "step": 361,
+      "training_surrogate": 0.029929302632808685
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00047864331281743944,
+      "gradient_norm_metric": 0.0004782949690707028,
+      "gradient_norm_strength": 1.8257367628393695e-05,
+      "step": 362,
+      "training_surrogate": 0.02992917411029339
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004781809402629733,
+      "gradient_norm_metric": 0.00047783515765331686,
+      "gradient_norm_strength": 1.81812429218553e-05,
+      "step": 363,
+      "training_surrogate": 0.02992905117571354
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004777016583830118,
+      "gradient_norm_metric": 0.00047735715634189546,
+      "gradient_norm_strength": 1.8139107851311564e-05,
+      "step": 364,
+      "training_surrogate": 0.02991301938891411
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004772534011863172,
+      "gradient_norm_metric": 0.0004769125080201775,
+      "gradient_norm_strength": 1.8034985259873793e-05,
+      "step": 365,
+      "training_surrogate": 0.02992052212357521
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004768157086800784,
+      "gradient_norm_metric": 0.00047647737665101886,
+      "gradient_norm_strength": 1.7959118849830702e-05,
+      "step": 366,
+      "training_surrogate": 0.02992040291428566
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00047637257375754416,
+      "gradient_norm_metric": 0.00047603657003492117,
+      "gradient_norm_strength": 1.7888902220875025e-05,
+      "step": 367,
+      "training_surrogate": 0.02992028184235096
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004759246075991541,
+      "gradient_norm_metric": 0.00047559142694808543,
+      "gradient_norm_strength": 1.780540515028406e-05,
+      "step": 368,
+      "training_surrogate": 0.02992015890777111
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000475530483527109,
+      "gradient_norm_metric": 0.00047519823419861495,
+      "gradient_norm_strength": 1.777308170858305e-05,
+      "step": 369,
+      "training_surrogate": 0.029919976368546486
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004750777443405241,
+      "gradient_norm_metric": 0.0004747481143567711,
+      "gradient_norm_strength": 1.769450682331808e-05,
+      "step": 370,
+      "training_surrogate": 0.029919857159256935
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004746688937302679,
+      "gradient_norm_metric": 0.00047434226144105196,
+      "gradient_norm_strength": 1.7606545952730812e-05,
+      "step": 371,
+      "training_surrogate": 0.02991974912583828
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004742573364637792,
+      "gradient_norm_metric": 0.000473933236207813,
+      "gradient_norm_strength": 1.7530413970234804e-05,
+      "step": 372,
+      "training_surrogate": 0.029919631779193878
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004738429270219058,
+      "gradient_norm_metric": 0.0004735214461106807,
+      "gradient_norm_strength": 1.745126792229712e-05,
+      "step": 373,
+      "training_surrogate": 0.029919521883130074
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004732527304440737,
+      "gradient_norm_metric": 0.00047286300105042756,
+      "gradient_norm_strength": 1.92023489944404e-05,
+      "step": 374,
+      "training_surrogate": 0.029924500733613968
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00047280974104069173,
+      "gradient_norm_metric": 0.00047242428991012275,
+      "gradient_norm_strength": 1.9087534383288585e-05,
+      "step": 375,
+      "training_surrogate": 0.029924383386969566
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00047241628635674715,
+      "gradient_norm_metric": 0.0004720369179267436,
+      "gradient_norm_strength": 1.8928252757177688e-05,
+      "step": 376,
+      "training_surrogate": 0.02992427721619606
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004722406738437712,
+      "gradient_norm_metric": 0.0004718660202343017,
+      "gradient_norm_strength": 1.880684976640623e-05,
+      "step": 377,
+      "training_surrogate": 0.02992406114935875
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00047182850539684296,
+      "gradient_norm_metric": 0.0004714617971330881,
+      "gradient_norm_strength": 1.859873009379953e-05,
+      "step": 378,
+      "training_surrogate": 0.029923954978585243
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004714380775112659,
+      "gradient_norm_metric": 0.00047107975115068257,
+      "gradient_norm_strength": 1.8377555534243584e-05,
+      "step": 379,
+      "training_surrogate": 0.02992384508252144
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004710070788860321,
+      "gradient_norm_metric": 0.00047065786202438176,
+      "gradient_norm_strength": 1.8134353013010696e-05,
+      "step": 380,
+      "training_surrogate": 0.029923735186457634,
+      "validation_error": 2.4911410079404318e-14,
+      "validation_hard": 0.02851562574508297,
+      "validation_leaders": 0.0950520858168602
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004706196777988225,
+      "gradient_norm_metric": 0.0004702793958131224,
+      "gradient_norm_strength": 1.7893878975883126e-05,
+      "step": 381,
+      "training_surrogate": 0.029923629015684128
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00047020602505654097,
+      "gradient_norm_metric": 0.00046987543464638293,
+      "gradient_norm_strength": 1.7628928617341444e-05,
+      "step": 382,
+      "training_surrogate": 0.029923688620328903
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00046981763443909585,
+      "gradient_norm_metric": 0.0004694963281508535,
+      "gradient_norm_strength": 1.7372645743307658e-05,
+      "step": 383,
+      "training_surrogate": 0.029923412948846817
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004693249939009547,
+      "gradient_norm_metric": 0.00046901172026991844,
+      "gradient_norm_strength": 1.7145173842436634e-05,
+      "step": 384,
+      "training_surrogate": 0.02992478385567665
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00046892595128156245,
+      "gradient_norm_metric": 0.00046862123417668045,
+      "gradient_norm_strength": 1.6902078641578555e-05,
+      "step": 385,
+      "training_surrogate": 0.029924675822257996
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00046852900413796306,
+      "gradient_norm_metric": 0.00046823304728604853,
+      "gradient_norm_strength": 1.6650299585307948e-05,
+      "step": 386,
+      "training_surrogate": 0.02992457151412964
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004681348509620875,
+      "gradient_norm_metric": 0.00046784718870185316,
+      "gradient_norm_strength": 1.6408761439379305e-05,
+      "step": 387,
+      "training_surrogate": 0.02992447093129158
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00046773377107456326,
+      "gradient_norm_metric": 0.0004674543743021786,
+      "gradient_norm_strength": 1.6164440239663236e-05,
+      "step": 388,
+      "training_surrogate": 0.029924359172582626
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000467348494566977,
+      "gradient_norm_metric": 0.00046706723514944315,
+      "gradient_norm_strength": 1.621216142666526e-05,
+      "step": 389,
+      "training_surrogate": 0.02992425672709942
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004669413610827178,
+      "gradient_norm_metric": 0.0004666675813496113,
+      "gradient_norm_strength": 1.5987530787242576e-05,
+      "step": 390,
+      "training_surrogate": 0.02992415986955166
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00046649720752611756,
+      "gradient_norm_metric": 0.0004662304709199816,
+      "gradient_norm_strength": 1.5772873666719534e-05,
+      "step": 391,
+      "training_surrogate": 0.029924048110842705
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004660471167881042,
+      "gradient_norm_metric": 0.00046579487388953567,
+      "gradient_norm_strength": 1.5331763279391453e-05,
+      "step": 392,
+      "training_surrogate": 0.02992423065006733
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004656596283894032,
+      "gradient_norm_metric": 0.00046541346819140017,
+      "gradient_norm_strength": 1.513892402726924e-05,
+      "step": 393,
+      "training_surrogate": 0.029924124479293823
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.000465291494037956,
+      "gradient_norm_metric": 0.000465050688944757,
+      "gradient_norm_strength": 1.4967069546401035e-05,
+      "step": 394,
+      "training_surrogate": 0.029924025759100914
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00046482920879498124,
+      "gradient_norm_metric": 0.00046459611621685326,
+      "gradient_norm_strength": 1.4718125385115854e-05,
+      "step": 395,
+      "training_surrogate": 0.029923932626843452
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004644506552722305,
+      "gradient_norm_metric": 0.00046422198647633195,
+      "gradient_norm_strength": 1.4572749023500364e-05,
+      "step": 396,
+      "training_surrogate": 0.029923832044005394
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00046409343485720456,
+      "gradient_norm_metric": 0.0004638696264009923,
+      "gradient_norm_strength": 1.4411670235858764e-05,
+      "step": 397,
+      "training_surrogate": 0.02992374263703823
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004637127567548305,
+      "gradient_norm_metric": 0.0004634956130757928,
+      "gradient_norm_strength": 1.4189958164934069e-05,
+      "step": 398,
+      "training_surrogate": 0.029923679307103157
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.0004633226490113884,
+      "gradient_norm_metric": 0.0004631088231690228,
+      "gradient_norm_strength": 1.4074275895836763e-05,
+      "step": 399,
+      "training_surrogate": 0.0299235787242651
+    },
+    {
+      "batch_indices": null,
+      "gradient_norm": 0.00046296094660647213,
+      "gradient_norm_metric": 0.00046275000204332173,
+      "gradient_norm_strength": 1.3973910427012015e-05,
+      "step": 400,
+      "training_surrogate": 0.02992347627878189,
+      "validation_error": 2.4911410079404318e-14,
+      "validation_hard": 0.02851562574508297,
+      "validation_leaders": 0.0950520858168602
+    }
+  ],
+  "seconds": 626.5456226049955,
+  "selected_update": 20,
+  "step": 400
+}

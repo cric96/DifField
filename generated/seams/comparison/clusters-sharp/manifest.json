@@ -1,0 +1,76 @@
+{
+  "config": {
+    "activation_probabilities": [
+      0.5
+    ],
+    "batch_size": 64,
+    "data_seed": 20260930,
+    "degree": 6,
+    "device": "cuda",
+    "distributed_conditions": [
+      "clean",
+      "partition"
+    ],
+    "distributed_episodes": 2,
+    "distributed_families": [
+      "gaussian",
+      "ring"
+    ],
+    "distributed_nodes": [
+      64
+    ],
+    "error_gain": 3.0,
+    "error_temperature": 0.07,
+    "eval_rounds": 96,
+    "final_rate_fraction": 0.1,
+    "gnn_learning_rate": 0.03,
+    "k_values": [
+      4,
+      8,
+      16
+    ],
+    "lambdas": [
+      0.3,
+      1.0,
+      3.0
+    ],
+    "leader_temperature": 0.1,
+    "learning_rate": 0.03,
+    "main_lambda": 0.3,
+    "network_learning_rate": 0.01,
+    "nodes": 64,
+    "profile": "compact-cpu",
+    "recovery_rounds": 5,
+    "recovery_threshold": 0.2,
+    "schema_version": 3,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "test_episodes": 4,
+    "threads": 1,
+    "topology_layouts": [
+      "uneven"
+    ],
+    "train_episodes": 16,
+    "train_rounds": 48,
+    "transfer_nodes": [
+      256
+    ],
+    "updates": 400,
+    "validate_every": 20,
+    "validation_episodes": 4
+  },
+  "profile": "compact-cpu",
+  "scenarios": [
+    "static",
+    "moving"
+  ],
+  "sizes": [
+    64,
+    16,
+    10,
+    10
+  ]
+}

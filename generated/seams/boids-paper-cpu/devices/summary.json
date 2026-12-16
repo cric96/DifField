@@ -1,0 +1,111 @@
+{
+  "config": {
+    "activation": 0.5,
+    "crash_fraction": 0.25,
+    "episodes": 20,
+    "events": {
+      "crash": 200,
+      "join": 300,
+      "split": 100
+    },
+    "join_fraction": 0.25,
+    "join_radius": 0.25,
+    "profile": "paper-cpu",
+    "recovery": {
+      "consecutive": 5,
+      "threshold": 0.15
+    },
+    "rounds": 400,
+    "seed": 0,
+    "size": 64,
+    "sizes": [
+      32,
+      64
+    ],
+    "split_shift": 0.1
+  },
+  "summary": {
+    "oracle/async": {
+      "activated": 0.5014563799351455,
+      "crash": {
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.09682961369135226,
+        "recovered": 20
+      },
+      "deviation_from_synchronous": 0.2788753477519254,
+      "deviation_from_teacher_async": 0.0,
+      "diverged": 0,
+      "join": {
+        "max_rounds": 23,
+        "median_rounds": 13.5,
+        "peak_change": 0.3210996049153787,
+        "recovered": 20
+      },
+      "lcc_final": 0.99921875,
+      "runs": 20,
+      "split": {
+        "max_rounds": 32,
+        "median_rounds": 23.0,
+        "peak_change": 0.6467333164757468,
+        "recovered": 20
+      }
+    },
+    "parametric/async": {
+      "activated": 0.5014563799351455,
+      "crash": {
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.10825045153467783,
+        "recovered": 20
+      },
+      "deviation_from_synchronous": 0.24155319151332483,
+      "deviation_from_teacher_async": 0.044873885998582295,
+      "diverged": 0,
+      "join": {
+        "max_rounds": 29,
+        "median_rounds": 11.0,
+        "peak_change": 0.3001997502915793,
+        "recovered": 20
+      },
+      "lcc_final": 0.99921875,
+      "runs": 20,
+      "split": {
+        "max_rounds": 34,
+        "median_rounds": 22.5,
+        "peak_change": 0.6305093955911034,
+        "recovered": 20
+      }
+    },
+    "parametric/sync": {
+      "activated": 1.0,
+      "crash": {
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.07187925830283994,
+        "recovered": 20
+      },
+      "deviation_from_synchronous": 0.0,
+      "deviation_from_teacher_async": 0.21863096653437913,
+      "diverged": 0,
+      "join": {
+        "max_rounds": 11,
+        "median_rounds": 8.0,
+        "peak_change": 0.4265798342098936,
+        "recovered": 20
+      },
+      "lcc_final": 0.99921875,
+      "runs": 20,
+      "split": {
+        "max_rounds": 15,
+        "median_rounds": 12.5,
+        "peak_change": 0.775983621364688,
+        "recovered": 20
+      }
+    },
+    "synchronous_equal_to_batched": {
+      "episodes": 20,
+      "equal": 20
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "config": {
+    "crash_fraction": 0.25,
+    "episodes": 20,
+    "events": {
+      "crash": 200,
+      "join": 300,
+      "split": 100
+    },
+    "join_fraction": 0.25,
+    "join_radius": 0.25,
+    "profile": "paper-cpu",
+    "recovery": {
+      "consecutive": 5,
+      "threshold": 0.15
+    },
+    "rounds": 400,
+    "sizes": [
+      32,
+      64
+    ],
+    "split_shift": 0.1
+  },
+  "summary": {
+    "N32/fixed": {
+      "crash": {
+        "lcc_min": 0.99,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.17461451324973015,
+        "recovered": 99
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.9928125,
+        "max_rounds": 91,
+        "median_rounds": 0.0,
+        "peak_change": 0.17773416007476592,
+        "recovered": 92
+      },
+      "lcc_final": 0.9928125,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.9853125,
+        "max_rounds": 85,
+        "median_rounds": 19.0,
+        "peak_change": 0.32586403812108794,
+        "recovered": 100
+      },
+      "spread_deviation_from_teacher": 0.6969143180309705,
+      "spread_final": 0.21864004379510885
+    },
+    "N32/gnn32": {
+      "crash": {
+        "lcc_min": 0.9554166666666666,
+        "max_rounds": 68,
+        "median_rounds": 0.0,
+        "peak_change": 0.2415444559080057,
+        "recovered": 91
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.975,
+        "max_rounds": 94,
+        "median_rounds": 10.0,
+        "peak_change": 1.141212437095115,
+        "recovered": 82
+      },
+      "lcc_final": 0.9765625,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.940625,
+        "max_rounds": 95,
+        "median_rounds": 38.0,
+        "peak_change": 1.9997244450318346,
+        "recovered": 61
+      },
+      "spread_deviation_from_teacher": 0.49693064507361745,
+      "spread_final": 0.05993375345692038
+    },
+    "N32/gnn64": {
+      "crash": {
+        "lcc_min": 0.9779166666666668,
+        "max_rounds": 28,
+        "median_rounds": 0.0,
+        "peak_change": 0.06434849137856573,
+        "recovered": 96
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.994375,
+        "max_rounds": 11,
+        "median_rounds": 6.0,
+        "peak_change": 0.519932327603398,
+        "recovered": 100
+      },
+      "lcc_final": 0.994375,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.96625,
+        "max_rounds": 84,
+        "median_rounds": 10.0,
+        "peak_change": 1.0798116404981724,
+        "recovered": 99
+      },
+      "spread_deviation_from_teacher": 0.39883294397801144,
+      "spread_final": 0.06985749403759839
+    },
+    "N32/oracle": {
+      "crash": {
+        "lcc_min": 0.84375,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.11310109895701366,
+        "recovered": 19
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.9515625,
+        "max_rounds": 17,
+        "median_rounds": 4.0,
+        "peak_change": 0.41138003975268517,
+        "recovered": 20
+      },
+      "lcc_final": 0.9515625,
+      "runs": 20,
+      "split": {
+        "lcc_min": 0.8484375,
+        "max_rounds": 49,
+        "median_rounds": 11.0,
+        "peak_change": 0.534221751641466,
+        "recovered": 19
+      },
+      "spread_deviation_from_teacher": 0.0,
+      "spread_final": 0.12530029274523258
+    },
+    "N32/parametric": {
+      "crash": {
+        "lcc_min": 0.85,
+        "max_rounds": 29,
+        "median_rounds": 0.0,
+        "peak_change": 0.12158207302146554,
+        "recovered": 95
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.930625,
+        "max_rounds": 9,
+        "median_rounds": 5.0,
+        "peak_change": 0.3866837131939887,
+        "recovered": 100
+      },
+      "lcc_final": 0.945,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.8540625,
+        "max_rounds": 43,
+        "median_rounds": 11.0,
+        "peak_change": 0.534892226564944,
+        "recovered": 95
+      },
+      "spread_deviation_from_teacher": 0.05948696142883527,
+      "spread_final": 0.12511975772678852
+    },
+    "N64/fixed": {
+      "crash": {
+        "lcc_min": 1.0,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.15361460041228012,
+        "recovered": 100
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 1.0,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.15524998052538716,
+        "recovered": 100
+      },
+      "lcc_final": 1.0,
+      "runs": 100,
+      "split": {
+        "lcc_min": 1.0,
+        "max_rounds": 35,
+        "median_rounds": 16.0,
+        "peak_change": 0.22757279851202156,
+        "recovered": 100
+      },
+      "spread_deviation_from_teacher": 1.635399261766793,
+      "spread_final": 0.30096595737338067
+    },
+    "N64/gnn32": {
+      "crash": {
+        "lcc_min": 0.991875,
+        "max_rounds": 32,
+        "median_rounds": 0.0,
+        "peak_change": 0.3141489042544326,
+        "recovered": 99
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.998125,
+        "max_rounds": 70,
+        "median_rounds": 13.5,
+        "peak_change": 1.383523428187382,
+        "recovered": 76
+      },
+      "lcc_final": 0.998125,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.99171875,
+        "max_rounds": 92,
+        "median_rounds": 43.0,
+        "peak_change": 2.739809708585907,
+        "recovered": 59
+      },
+      "spread_deviation_from_teacher": 0.5201967388581088,
+      "spread_final": 0.042245787240564825
+    },
+    "N64/gnn64": {
+      "crash": {
+        "lcc_min": 0.9989583333333334,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.01935553013455148,
+        "recovered": 100
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.99921875,
+        "max_rounds": 11,
+        "median_rounds": 6.0,
+        "peak_change": 0.5519312113042804,
+        "recovered": 100
+      },
+      "lcc_final": 0.99921875,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.99921875,
+        "max_rounds": 17,
+        "median_rounds": 10.0,
+        "peak_change": 1.2126489379191556,
+        "recovered": 99
+      },
+      "spread_deviation_from_teacher": 0.30542448010081996,
+      "spread_final": 0.06506105070561172
+    },
+    "N64/oracle": {
+      "crash": {
+        "lcc_min": 0.98125,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.07255937921977668,
+        "recovered": 20
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.99921875,
+        "max_rounds": 10,
+        "median_rounds": 7.0,
+        "peak_change": 0.4219366260113057,
+        "recovered": 20
+      },
+      "lcc_final": 0.99921875,
+      "runs": 20,
+      "split": {
+        "lcc_min": 0.98125,
+        "max_rounds": 14,
+        "median_rounds": 12.0,
+        "peak_change": 0.7784684710358949,
+        "recovered": 20
+      },
+      "spread_deviation_from_teacher": 0.0,
+      "spread_final": 0.0940364670753479
+    },
+    "N64/parametric": {
+      "crash": {
+        "lcc_min": 0.98125,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.0761542793993536,
+        "recovered": 100
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.99921875,
+        "max_rounds": 14,
+        "median_rounds": 8.0,
+        "peak_change": 0.4243806027281846,
+        "recovered": 100
+      },
+      "lcc_final": 0.99921875,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.98125,
+        "max_rounds": 15,
+        "median_rounds": 12.0,
+        "peak_change": 0.7796554114893588,
+        "recovered": 100
+      },
+      "spread_deviation_from_teacher": 0.030174896862203954,
+      "spread_final": 0.09391822977364063
+    }
+  }
+}

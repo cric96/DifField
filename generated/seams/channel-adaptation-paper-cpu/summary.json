@@ -1,0 +1,97 @@
+{
+  "config": {
+    "data_seed": 20261012,
+    "dest": [
+      0.9,
+      0.1
+    ],
+    "events": {
+      "clear": 400,
+      "obstacle": 100,
+      "relocate": 550
+    },
+    "nodes": 1000,
+    "obstacle": [
+      0.3,
+      0.7,
+      0.35,
+      1.0
+    ],
+    "profile": "paper-cpu",
+    "radius": 0.06,
+    "recovery": {
+      "consecutive": 5,
+      "threshold": 0.05
+    },
+    "relocated": [
+      0.9,
+      0.9
+    ],
+    "rounds": 700,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "source": [
+      0.1,
+      0.9
+    ],
+    "stale_tolerance": 0.001,
+    "tolerance": 0.02
+  },
+  "events": {
+    "clear": {
+      "censored": 0,
+      "frozen_mean": 1.0,
+      "max_rounds": 43,
+      "median_rounds": 41.0,
+      "min_rounds": 40,
+      "quality_min_mean": 0.24058023802879708,
+      "recovered": 10,
+      "round": 400,
+      "stale_end_mean": 0.0,
+      "stale_end_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "obstacle": {
+      "censored": 0,
+      "frozen_mean": 0.0,
+      "max_rounds": 213,
+      "median_rounds": 81.0,
+      "min_rounds": 59,
+      "quality_min_mean": 0.0,
+      "recovered": 10,
+      "round": 100,
+      "stale_end_mean": 0.0,
+      "stale_end_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "relocate": {
+      "censored": 0,
+      "frozen_mean": 0.0,
+      "max_rounds": 42,
+      "median_rounds": 38.0,
+      "min_rounds": 36,
+      "quality_min_mean": 0.0,
+      "recovered": 10,
+      "round": 550,
+      "stale_end_mean": 0.2818,
+      "stale_end_range": [
+        0.084,
+        0.387
+      ]
+    }
+  }
+}

@@ -1,0 +1,1107 @@
+{
+  "boids_adaptation": {
+    "N32/fixed": {
+      "crash": {
+        "lcc_min": 0.99,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.17461451324973015,
+        "recovered": 99
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.9928125,
+        "max_rounds": 91,
+        "median_rounds": 0.0,
+        "peak_change": 0.17773416007476592,
+        "recovered": 92
+      },
+      "lcc_final": 0.9928125,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.9853125,
+        "max_rounds": 85,
+        "median_rounds": 19.0,
+        "peak_change": 0.32586403812108794,
+        "recovered": 100
+      },
+      "spread_deviation_from_teacher": 0.6969143180309705,
+      "spread_final": 0.21864004379510885
+    },
+    "N32/gnn32": {
+      "crash": {
+        "lcc_min": 0.9554166666666666,
+        "max_rounds": 68,
+        "median_rounds": 0.0,
+        "peak_change": 0.2415444559080057,
+        "recovered": 91
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.975,
+        "max_rounds": 94,
+        "median_rounds": 10.0,
+        "peak_change": 1.141212437095115,
+        "recovered": 82
+      },
+      "lcc_final": 0.9765625,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.940625,
+        "max_rounds": 95,
+        "median_rounds": 38.0,
+        "peak_change": 1.9997244450318346,
+        "recovered": 61
+      },
+      "spread_deviation_from_teacher": 0.49693064507361745,
+      "spread_final": 0.05993375345692038
+    },
+    "N32/gnn64": {
+      "crash": {
+        "lcc_min": 0.9779166666666668,
+        "max_rounds": 28,
+        "median_rounds": 0.0,
+        "peak_change": 0.06434849137856573,
+        "recovered": 96
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.994375,
+        "max_rounds": 11,
+        "median_rounds": 6.0,
+        "peak_change": 0.519932327603398,
+        "recovered": 100
+      },
+      "lcc_final": 0.994375,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.96625,
+        "max_rounds": 84,
+        "median_rounds": 10.0,
+        "peak_change": 1.0798116404981724,
+        "recovered": 99
+      },
+      "spread_deviation_from_teacher": 0.39883294397801144,
+      "spread_final": 0.06985749403759839
+    },
+    "N32/oracle": {
+      "crash": {
+        "lcc_min": 0.84375,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.11310109895701366,
+        "recovered": 19
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.9515625,
+        "max_rounds": 17,
+        "median_rounds": 4.0,
+        "peak_change": 0.41138003975268517,
+        "recovered": 20
+      },
+      "lcc_final": 0.9515625,
+      "runs": 20,
+      "split": {
+        "lcc_min": 0.8484375,
+        "max_rounds": 49,
+        "median_rounds": 11.0,
+        "peak_change": 0.534221751641466,
+        "recovered": 19
+      },
+      "spread_deviation_from_teacher": 0.0,
+      "spread_final": 0.12530029274523258
+    },
+    "N32/parametric": {
+      "crash": {
+        "lcc_min": 0.85,
+        "max_rounds": 29,
+        "median_rounds": 0.0,
+        "peak_change": 0.12158207302146554,
+        "recovered": 95
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.930625,
+        "max_rounds": 9,
+        "median_rounds": 5.0,
+        "peak_change": 0.3866837131939887,
+        "recovered": 100
+      },
+      "lcc_final": 0.945,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.8540625,
+        "max_rounds": 43,
+        "median_rounds": 11.0,
+        "peak_change": 0.534892226564944,
+        "recovered": 95
+      },
+      "spread_deviation_from_teacher": 0.05948696142883527,
+      "spread_final": 0.12511975772678852
+    },
+    "N64/fixed": {
+      "crash": {
+        "lcc_min": 1.0,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.15361460041228012,
+        "recovered": 100
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 1.0,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.15524998052538716,
+        "recovered": 100
+      },
+      "lcc_final": 1.0,
+      "runs": 100,
+      "split": {
+        "lcc_min": 1.0,
+        "max_rounds": 35,
+        "median_rounds": 16.0,
+        "peak_change": 0.22757279851202156,
+        "recovered": 100
+      },
+      "spread_deviation_from_teacher": 1.635399261766793,
+      "spread_final": 0.30096595737338067
+    },
+    "N64/gnn32": {
+      "crash": {
+        "lcc_min": 0.991875,
+        "max_rounds": 32,
+        "median_rounds": 0.0,
+        "peak_change": 0.3141489042544326,
+        "recovered": 99
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.998125,
+        "max_rounds": 70,
+        "median_rounds": 13.5,
+        "peak_change": 1.383523428187382,
+        "recovered": 76
+      },
+      "lcc_final": 0.998125,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.99171875,
+        "max_rounds": 92,
+        "median_rounds": 43.0,
+        "peak_change": 2.739809708585907,
+        "recovered": 59
+      },
+      "spread_deviation_from_teacher": 0.5201967388581088,
+      "spread_final": 0.042245787240564825
+    },
+    "N64/gnn64": {
+      "crash": {
+        "lcc_min": 0.9989583333333334,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.01935553013455148,
+        "recovered": 100
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.99921875,
+        "max_rounds": 11,
+        "median_rounds": 6.0,
+        "peak_change": 0.5519312113042804,
+        "recovered": 100
+      },
+      "lcc_final": 0.99921875,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.99921875,
+        "max_rounds": 17,
+        "median_rounds": 10.0,
+        "peak_change": 1.2126489379191556,
+        "recovered": 99
+      },
+      "spread_deviation_from_teacher": 0.30542448010081996,
+      "spread_final": 0.06506105070561172
+    },
+    "N64/oracle": {
+      "crash": {
+        "lcc_min": 0.98125,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.07255937921977668,
+        "recovered": 20
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.99921875,
+        "max_rounds": 10,
+        "median_rounds": 7.0,
+        "peak_change": 0.4219366260113057,
+        "recovered": 20
+      },
+      "lcc_final": 0.99921875,
+      "runs": 20,
+      "split": {
+        "lcc_min": 0.98125,
+        "max_rounds": 14,
+        "median_rounds": 12.0,
+        "peak_change": 0.7784684710358949,
+        "recovered": 20
+      },
+      "spread_deviation_from_teacher": 0.0,
+      "spread_final": 0.0940364670753479
+    },
+    "N64/parametric": {
+      "crash": {
+        "lcc_min": 0.98125,
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.0761542793993536,
+        "recovered": 100
+      },
+      "diverged": 0,
+      "join": {
+        "lcc_min": 0.99921875,
+        "max_rounds": 14,
+        "median_rounds": 8.0,
+        "peak_change": 0.4243806027281846,
+        "recovered": 100
+      },
+      "lcc_final": 0.99921875,
+      "runs": 100,
+      "split": {
+        "lcc_min": 0.98125,
+        "max_rounds": 15,
+        "median_rounds": 12.0,
+        "peak_change": 0.7796554114893588,
+        "recovered": 100
+      },
+      "spread_deviation_from_teacher": 0.030174896862203954,
+      "spread_final": 0.09391822977364063
+    }
+  },
+  "boids_devices": {
+    "oracle/async": {
+      "activated": 0.5014563799351455,
+      "crash": {
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.09682961369135226,
+        "recovered": 20
+      },
+      "deviation_from_synchronous": 0.2788753477519254,
+      "deviation_from_teacher_async": 0.0,
+      "diverged": 0,
+      "join": {
+        "max_rounds": 23,
+        "median_rounds": 13.5,
+        "peak_change": 0.3210996049153787,
+        "recovered": 20
+      },
+      "lcc_final": 0.99921875,
+      "runs": 20,
+      "split": {
+        "max_rounds": 32,
+        "median_rounds": 23.0,
+        "peak_change": 0.6467333164757468,
+        "recovered": 20
+      }
+    },
+    "parametric/async": {
+      "activated": 0.5014563799351455,
+      "crash": {
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.10825045153467783,
+        "recovered": 20
+      },
+      "deviation_from_synchronous": 0.24155319151332483,
+      "deviation_from_teacher_async": 0.044873885998582295,
+      "diverged": 0,
+      "join": {
+        "max_rounds": 29,
+        "median_rounds": 11.0,
+        "peak_change": 0.3001997502915793,
+        "recovered": 20
+      },
+      "lcc_final": 0.99921875,
+      "runs": 20,
+      "split": {
+        "max_rounds": 34,
+        "median_rounds": 22.5,
+        "peak_change": 0.6305093955911034,
+        "recovered": 20
+      }
+    },
+    "parametric/sync": {
+      "activated": 1.0,
+      "crash": {
+        "max_rounds": 0,
+        "median_rounds": 0.0,
+        "peak_change": 0.07187925830283994,
+        "recovered": 20
+      },
+      "deviation_from_synchronous": 0.0,
+      "deviation_from_teacher_async": 0.21863096653437913,
+      "diverged": 0,
+      "join": {
+        "max_rounds": 11,
+        "median_rounds": 8.0,
+        "peak_change": 0.4265798342098936,
+        "recovered": 20
+      },
+      "lcc_final": 0.99921875,
+      "runs": 20,
+      "split": {
+        "max_rounds": 15,
+        "median_rounds": 12.5,
+        "peak_change": 0.775983621364688,
+        "recovered": 20
+      }
+    },
+    "synchronous_equal_to_batched": {
+      "episodes": 20,
+      "equal": 20
+    }
+  },
+  "boids_sync_async_rmse": {
+    "diffield_async": {
+      "final": 0.0001648953771206152,
+      "mean": 1.160077921197438e-05
+    },
+    "diffield_async_vs_sync_teacher": {
+      "final": 0.07487900473177433,
+      "mean": 0.044532171317829626
+    },
+    "diffield_sync": {
+      "final": 0.0014058342285534309,
+      "mean": 0.0001360087465316739
+    },
+    "gnn32_async": {
+      "final": 0.09000440750271083,
+      "mean": 0.05686226315097884
+    },
+    "gnn32_sync": {
+      "final": 0.06403959531337022,
+      "mean": 0.03940774879612339
+    },
+    "gnn64_async": {
+      "final": 0.08894396789371967,
+      "mean": 0.05706607914180495
+    },
+    "gnn64_sync": {
+      "final": 0.05942743711173534,
+      "mean": 0.03673459176595013
+    },
+    "teacher_async": {
+      "final": 0.07488820906728506,
+      "mean": 0.04453206400115353
+    }
+  },
+  "channel": {
+    "clear": {
+      "censored": 0,
+      "frozen_mean": 1.0,
+      "max_rounds": 43,
+      "median_rounds": 41.0,
+      "min_rounds": 40,
+      "quality_min_mean": 0.24058023802879708,
+      "recovered": 10,
+      "round": 400,
+      "stale_end_mean": 0.0,
+      "stale_end_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "obstacle": {
+      "censored": 0,
+      "frozen_mean": 0.0,
+      "max_rounds": 213,
+      "median_rounds": 81.0,
+      "min_rounds": 59,
+      "quality_min_mean": 0.0,
+      "recovered": 10,
+      "round": 100,
+      "stale_end_mean": 0.0,
+      "stale_end_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "relocate": {
+      "censored": 0,
+      "frozen_mean": 0.0,
+      "max_rounds": 42,
+      "median_rounds": 38.0,
+      "min_rounds": 36,
+      "quality_min_mean": 0.0,
+      "recovered": 10,
+      "round": 550,
+      "stale_end_mean": 0.2818,
+      "stale_end_range": [
+        0.084,
+        0.387
+      ]
+    }
+  },
+  "recovery": {
+    "$\\mathit{(a)}$ channel/destination moved": {
+      "median": 38.0,
+      "recovered": 10,
+      "runs": 10
+    },
+    "$\\mathit{(a)}$ channel/obstacle": {
+      "median": 81.0,
+      "recovered": 10,
+      "runs": 10
+    },
+    "$\\mathit{(a)}$ channel/obstacle removed": {
+      "median": 41.0,
+      "recovered": 10,
+      "runs": 10
+    },
+    "$\\mathit{(b)}$ regions: leader crash/DifField, async": {
+      "median": 26.5,
+      "recovered": 10,
+      "runs": 10
+    },
+    "$\\mathit{(b)}$ regions: leader crash/DifField, sync": {
+      "median": 11.0,
+      "recovered": 10,
+      "runs": 10
+    },
+    "$\\mathit{(b)}$ regions: leader crash/initial, async": {
+      "median": 13.5,
+      "recovered": 6,
+      "runs": 10
+    },
+    "$\\mathit{(b)}$ regions: leader crash/initial, sync": {
+      "median": 6.0,
+      "recovered": 6,
+      "runs": 10
+    },
+    "$\\mathit{(c)}$ regions: transient faults (async)/link loss, DifField": {
+      "median": 41.0,
+      "recovered": 10,
+      "runs": 10
+    },
+    "$\\mathit{(c)}$ regions: transient faults (async)/link loss, initial": {
+      "median": 36.0,
+      "recovered": 10,
+      "runs": 10
+    },
+    "$\\mathit{(c)}$ regions: transient faults (async)/partition, DifField": {
+      "median": 33.0,
+      "recovered": 10,
+      "runs": 10
+    },
+    "$\\mathit{(c)}$ regions: transient faults (async)/partition, initial": {
+      "median": 33.5,
+      "recovered": 10,
+      "runs": 10
+    },
+    "$\\mathit{(c)}$ regions: transient faults (async)/paused, DifField": {
+      "median": 12.0,
+      "recovered": 10,
+      "runs": 10
+    },
+    "$\\mathit{(c)}$ regions: transient faults (async)/paused, initial": {
+      "median": 15.0,
+      "recovered": 10,
+      "runs": 10
+    }
+  },
+  "rq1": {
+    "boids": {
+      "initial_weights_loss": 0.5343444347381592,
+      "position_rmse": {
+        "DifField": 6.52950257062912e-06,
+        "untrained": 0.061237458139657974
+      },
+      "validation_loss": {
+        "gnn32": 0.5505305528640747,
+        "gnn64": 0.5352851152420044,
+        "parametric": 5.176369315823548e-13
+      }
+    },
+    "regions": {
+      "fixed-combined": {
+        "moving": {
+          "ari": 0.8158314357639669,
+          "ci95": [
+            0.7527963763405989,
+            0.8757432949280386
+          ]
+        },
+        "regions": 6.8,
+        "static": {
+          "ari": 0.8600523699185489,
+          "ci95": [
+            0.8053121687819981,
+            0.9111025343416687
+          ]
+        }
+      },
+      "gnn-central": {
+        "moving": {
+          "ari": 0.8903732724364091,
+          "ci95": [
+            0.8248078753865787,
+            0.9530290716840862
+          ]
+        },
+        "regions": 4.833333333333333,
+        "static": {
+          "ari": 0.8745028654895552,
+          "ci95": [
+            0.789772035199119,
+            0.9496999826400192
+          ]
+        }
+      },
+      "kmeans": {
+        "moving": {
+          "ari": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "regions": 4.0,
+        "static": {
+          "ari": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "parametric": {
+        "moving": {
+          "ari": 0.9823439250616122,
+          "ci95": [
+            0.9709020253866474,
+            0.9919548710937502
+          ]
+        },
+        "regions": 4.0,
+        "static": {
+          "ari": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "ward": {
+        "moving": {
+          "ari": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "regions": 4.0,
+        "static": {
+          "ari": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "rq2_snapshots": {
+    "channel": {
+      "rounds": [
+        99,
+        102,
+        173
+      ],
+      "seed": 0
+    },
+    "regions": {
+      "ari": [
+        0.8886033982594281,
+        1.0,
+        1.0
+      ],
+      "episode": "clusters-test-0-k4-s0.3-crash",
+      "fault_at": 32,
+      "rounds": [
+        31,
+        34,
+        61
+      ],
+      "seed": 0
+    }
+  },
+  "rq3": {
+    "cpu_seconds": {
+      "N1000": 0.18716551812940452,
+      "N16000": 1.1679895658126043,
+      "N2000": 0.3096579228149494,
+      "N32000": 2.7044144266837975,
+      "N4000": 0.3169072798482375,
+      "N8000": 0.5939830363749934
+    },
+    "gpu_seconds": {
+      "N1000": 0.15956232906864898,
+      "N16000": 0.17264397972212464,
+      "N2000": 0.16703416440395813,
+      "N32000": 0.1913822507176519,
+      "N4000": 0.15609436222621298,
+      "N8000": 0.17350315953444806
+    },
+    "max_speedup": 14.130957372184143,
+    "speedup": {
+      "N1000-k12": 1.01337789393778,
+      "N1000-k16": 0.9464121226003516,
+      "N1000-k32": 1.1729931445716095,
+      "N1000-k4": 0.8165706076303609,
+      "N1000-k8": 1.2582553133617707,
+      "N16000-k12": 4.269887285463397,
+      "N16000-k16": 4.639151301451467,
+      "N16000-k32": 6.7653072391665,
+      "N16000-k4": 2.5457740615477555,
+      "N16000-k8": 2.884543032916959,
+      "N2000-k12": 1.691669349178197,
+      "N2000-k16": 2.0212253117313406,
+      "N2000-k32": 1.8538598011965246,
+      "N2000-k4": 0.9683283655683929,
+      "N2000-k8": 1.7933635388865516,
+      "N32000-k12": 6.70996857075529,
+      "N32000-k16": 8.630304363074584,
+      "N32000-k32": 14.130957372184143,
+      "N32000-k4": 4.545249121938199,
+      "N32000-k8": 6.481880995689724,
+      "N4000-k12": 1.3919501077807634,
+      "N4000-k16": 1.5787456200306078,
+      "N4000-k32": 2.0302288649539655,
+      "N4000-k4": 1.2117036407874644,
+      "N4000-k8": 1.7908076651786013,
+      "N8000-k12": 2.3676086518658512,
+      "N8000-k16": 3.329183213122469,
+      "N8000-k32": 3.4234710074951775,
+      "N8000-k4": 1.3983211735682988,
+      "N8000-k8": 1.7051130986894043
+    }
+  },
+  "scr": {
+    "fixed-combined": {
+      "after_restore_median": null,
+      "after_restore_rounds": [],
+      "ari_before": 0.8600523699185487,
+      "ari_during": 0.8211286512059232,
+      "ari_final": 0.8650428285983466,
+      "ari_trough": 0.4279402122769276,
+      "max_rounds": 19,
+      "median_rounds": 13.5,
+      "recovered": 6,
+      "rounds": [
+        9,
+        15,
+        11,
+        12,
+        19,
+        17
+      ],
+      "runs": 10
+    },
+    "parametric": {
+      "after_restore_median": null,
+      "after_restore_rounds": [],
+      "ari_before": 0.9518892276207557,
+      "ari_during": 0.9348256400730829,
+      "ari_final": 1.0,
+      "ari_trough": 0.5482784822876381,
+      "max_rounds": 33,
+      "median_rounds": 26.5,
+      "recovered": 10,
+      "rounds": [
+        25,
+        29,
+        26,
+        27,
+        22,
+        28,
+        33,
+        29,
+        18,
+        24
+      ],
+      "runs": 10
+    }
+  },
+  "scr_clean": {
+    "fixed-combined": {
+      "after_restore_median": 0.0,
+      "after_restore_rounds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ari_before": 0.8600523699185488,
+      "ari_during": 0.8600523699185487,
+      "ari_final": 0.8600523699185488,
+      "ari_trough": 0.8600523699185487,
+      "max_rounds": 0,
+      "median_rounds": 0.0,
+      "recovered": 10,
+      "rounds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "runs": 10
+    },
+    "parametric": {
+      "after_restore_median": 0.0,
+      "after_restore_rounds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ari_before": 0.983152459772112,
+      "ari_during": 0.9997137626448225,
+      "ari_final": 1.0,
+      "ari_trough": 0.9977101011585798,
+      "max_rounds": 0,
+      "median_rounds": 0.0,
+      "recovered": 10,
+      "rounds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "runs": 10
+    }
+  },
+  "scr_snapshot": {
+    "episode": "clusters-test-0-k4-s0.3-clean",
+    "fixed-combined": {
+      "ari": 0.8828711183904738,
+      "leaders": 7,
+      "regions": 7
+    },
+    "parametric": {
+      "ari": 1.0,
+      "leaders": 4,
+      "regions": 4
+    },
+    "round": 95
+  },
+  "scr_sync": {
+    "fixed-combined": {
+      "after_restore_median": null,
+      "after_restore_rounds": [],
+      "ari_before": 0.8600523699185487,
+      "ari_during": 0.8418853756717505,
+      "ari_final": 0.8650428285983465,
+      "ari_trough": 0.17019589428636409,
+      "max_rounds": 7,
+      "median_rounds": 6.0,
+      "recovered": 6,
+      "rounds": [
+        6,
+        6,
+        5,
+        6,
+        6,
+        7
+      ],
+      "runs": 10
+    },
+    "parametric": {
+      "after_restore_median": null,
+      "after_restore_rounds": [],
+      "ari_before": 1.0,
+      "ari_during": 0.967951342663165,
+      "ari_final": 1.0,
+      "ari_trough": 0.29424565106934886,
+      "max_rounds": 12,
+      "median_rounds": 11.0,
+      "recovered": 10,
+      "rounds": [
+        12,
+        11,
+        12,
+        11,
+        12,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "runs": 10
+    }
+  },
+  "scr_transient": {
+    "link_loss": {
+      "fixed-combined": {
+        "after_restore_median": 4.0,
+        "after_restore_rounds": [
+          8,
+          3,
+          4,
+          5,
+          2,
+          4,
+          3,
+          5,
+          4,
+          5
+        ],
+        "ari_before": 0.8600523699185488,
+        "ari_during": 0.5140739376737669,
+        "ari_final": 0.8600523699185484,
+        "ari_trough": 0.3289568538070103,
+        "max_rounds": 40,
+        "median_rounds": 36.0,
+        "recovered": 10,
+        "rounds": [
+          40,
+          35,
+          36,
+          37,
+          34,
+          36,
+          35,
+          37,
+          36,
+          37
+        ],
+        "runs": 10
+      },
+      "parametric": {
+        "after_restore_median": 9.0,
+        "after_restore_rounds": [
+          4,
+          9,
+          15,
+          11,
+          11,
+          7,
+          9,
+          7,
+          10,
+          9
+        ],
+        "ari_before": 0.9833930367880062,
+        "ari_during": 0.6427331692369169,
+        "ari_final": 0.987793741216647,
+        "ari_trough": 0.39787338037539105,
+        "max_rounds": 47,
+        "median_rounds": 41.0,
+        "recovered": 10,
+        "rounds": [
+          36,
+          41,
+          47,
+          43,
+          43,
+          39,
+          41,
+          39,
+          42,
+          41
+        ],
+        "runs": 10
+      }
+    },
+    "node_stop": {
+      "fixed-combined": {
+        "after_restore_median": 4.0,
+        "after_restore_rounds": [
+          3,
+          5,
+          0,
+          2,
+          7,
+          5,
+          8,
+          1,
+          2,
+          5
+        ],
+        "ari_before": 0.8600523699185487,
+        "ari_during": 0.8275854792395207,
+        "ari_final": 0.8600523699185487,
+        "ari_trough": 0.7545434714584208,
+        "max_rounds": 37,
+        "median_rounds": 15.0,
+        "recovered": 10,
+        "rounds": [
+          35,
+          16,
+          6,
+          34,
+          10,
+          17,
+          14,
+          0,
+          6,
+          37
+        ],
+        "runs": 10
+      },
+      "parametric": {
+        "after_restore_median": 1.0,
+        "after_restore_rounds": [
+          3,
+          1,
+          12,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          4
+        ],
+        "ari_before": 0.9716966359278544,
+        "ari_during": 0.9591424077107298,
+        "ari_final": 0.969094325222723,
+        "ari_trough": 0.8449549837799445,
+        "max_rounds": 26,
+        "median_rounds": 12.0,
+        "recovered": 10,
+        "rounds": [
+          4,
+          25,
+          22,
+          24,
+          0,
+          0,
+          5,
+          0,
+          26,
+          19
+        ],
+        "runs": 10
+      }
+    },
+    "partition": {
+      "fixed-combined": {
+        "after_restore_median": 1.5,
+        "after_restore_rounds": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          4,
+          2,
+          5,
+          3,
+          1
+        ],
+        "ari_before": 0.8600523699185487,
+        "ari_during": 0.7773827881657385,
+        "ari_final": 0.8600523699185488,
+        "ari_trough": 0.7587140966776424,
+        "max_rounds": 37,
+        "median_rounds": 33.5,
+        "recovered": 10,
+        "rounds": [
+          2,
+          32,
+          34,
+          33,
+          10,
+          36,
+          34,
+          37,
+          35,
+          33
+        ],
+        "runs": 10
+      },
+      "parametric": {
+        "after_restore_median": 1.0,
+        "after_restore_rounds": [
+          3,
+          1,
+          3,
+          1,
+          2,
+          0,
+          0,
+          1,
+          3,
+          1
+        ],
+        "ari_before": 0.9374884262049619,
+        "ari_during": 0.8814938461683335,
+        "ari_final": 0.97167161606212,
+        "ari_trough": 0.8136396496330136,
+        "max_rounds": 35,
+        "median_rounds": 33.0,
+        "recovered": 10,
+        "rounds": [
+          35,
+          33,
+          35,
+          33,
+          34,
+          32,
+          2,
+          33,
+          35,
+          2
+        ],
+        "runs": 10
+      }
+    }
+  },
+  "sync_deviation": {
+    "Boids, diffield": {
+      "episodes": 20,
+      "mean": 0.24155319151332483
+    },
+    "Boids, teacher": {
+      "episodes": 20,
+      "mean": 0.28385386629602616
+    },
+    "regions, diffield": {
+      "episodes": 50,
+      "mean": 0.0857486671220655
+    },
+    "regions, initial": {
+      "episodes": 50,
+      "mean": 0.04797255801497241
+    }
+  }
+}
