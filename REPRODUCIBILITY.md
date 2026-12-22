@@ -139,8 +139,9 @@ for the clean batched evaluations.
   `moving-batched-clean-*.json` for models trained on static zones. Bars
   show mean final adjusted Rand index (ARI) with 95% intervals. The
   region count K averages `metrics.clusters_final` on static episodes.
-  The initial program, DifField and the central GNN infer K. K-means and
-  Ward receive K = 4, marked with an asterisk.
+  The initial program, DifField and the central GNN infer K. K-means
+  receives K = 4, marked with an asterisk. The campaign also runs Ward
+  clustering, which the figure omits.
 
 ### Check the RQ1 reference values
 

@@ -566,7 +566,6 @@ SCR_METHODS = (  # method, label, colour, given K
     ("parametric", "DifField, learned", BLUE, False),
     ("gnn-central", "central GNN", GNN64, False),
     ("kmeans", "K-means", "#5d5b56", True),
-    ("ward", "Ward", "#5d5b56", True),
 )
 
 
@@ -606,11 +605,12 @@ def regions_panel_ari(ax, root, *, scenario="static", letter="f"):
     ax.set_yticks(range(len(SCR_METHODS)), [short.get(m[0], m[1]) for m in SCR_METHODS],
                   fontsize=FONT - 1)  # fmt: skip
     ax.set(xlim=(0, 1), ylim=(len(SCR_METHODS) - 0.5, -0.5))
-    ax.set_xlabel("clustering ARI", labelpad=1.5)
+    ax.set_xlabel("clustering ARI", labelpad=0.5)
     ax.set_xticks([0, 0.5, 1])
+    ax.tick_params(axis="x", length=1.5, pad=1.0)
     ax.tick_params(axis="y", length=0)
     ax.grid(axis="y", visible=False)
-    ax.set_title(panel(letter, "regions"), loc="left", pad=2)
+    ax.set_title(panel(letter, "regions"), loc="left", pad=2, x=-0.42)
     zone_handles = [
         Rectangle((0, 0), 1, 1, facecolor=MUTED, edgecolor=MUTED, label="static"),
         Rectangle((0, 0), 1, 1, facecolor="white", edgecolor=MUTED, hatch="///",
@@ -633,14 +633,13 @@ def rq1_figure(boids, root, out):
     top_axes = [fig.add_subplot(top_grid[0, k]) for k in (0, 2, 4, 6, 8, 10)]
     boids_numbers, _ = boids_row(top_axes, boids)
 
-    bot_widths = (0.95, 0.06, 0.95, 0.06, 0.95, 0.06, 0.95, 0.52, 2.05)
-    bot_grid = fig.add_gridspec(
-        1, len(bot_widths), width_ratios=bot_widths, wspace=0,
-        left=0.058, right=0.962, bottom=0.04, top=0.33,
-    )
-    bot_axes = [fig.add_subplot(bot_grid[0, k]) for k in (0, 2, 4, 6, 8)]
-    scr_snapshot_panels(bot_axes[:4], root, letters="ghij", one_line=True)
-    regions = regions_panel_ari(bot_axes[4], root, letter="k")
+    bottom, top = 0.04, 0.35
+    map_grid = fig.add_gridspec(1, 4, wspace=0.08, left=0.03, right=0.655, bottom=bottom, top=top)
+    map_axes = [fig.add_subplot(map_grid[0, k]) for k in range(4)]
+    scr_snapshot_panels(map_axes, root, letters="ghij", one_line=True)
+    # The axis label of (k) ends where the maps do, so that it adds no height to the row.
+    ari_grid = fig.add_gridspec(1, 1, left=0.755, right=0.962, bottom=bottom + 0.105, top=top)
+    regions = regions_panel_ari(fig.add_subplot(ari_grid[0, 0]), root, letter="k")
     save_figure(fig, out / "rq1", dpi=300)
     return {"boids": boids_numbers, "regions": regions}
 
