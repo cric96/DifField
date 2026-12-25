@@ -218,9 +218,9 @@ differences (step 0.15 on the six named weights):
 - **Leader term, `T=0.1`:** its gradient agrees with the differences.
 - **Error term, `T=0.07`:** it keeps the right sign; sharper temperatures explode
   through time.
-- **Error gain:** the error slope is still about 3x weaker than the hard
-  difference (least squares 3.1 in both studies), so training weights the error
-  term by `error_gain = 3`.
+- **Error gain:** training weights the relaxed error by 3 (`error_gain`) to
+  compensate for its weaker gradient. Validation and all reported results use
+  the plain objective.
 
 Evaluation, selection and every reported number use the hard program.
 `sensitivity.json` reports, for each named weight:
