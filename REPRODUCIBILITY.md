@@ -143,6 +143,27 @@ for the clean batched evaluations.
   receives K = 4, marked with an asterisk. The campaign also runs Ward
   clustering, which the figure omits.
 
+### Training temperatures (no figure)
+
+The [temperature study](examples/seams/space_fluid/temperatures.py) retrains the
+regions program with both temperatures multiplied by 0.5, 1, 2 and 4, in one run
+of 30 updates each. The bundled results are in
+`generated/seams/comparison/temperatures.json`.
+
+- **Higher temperatures.** With factors 2 and 4, `test_ari` stays at 1.0 on
+  static zones and is 0.90 on drifting ones, against 0.98 with factor 1.
+- **Halved temperatures.** `gradient_norm_max` grows to about 10^7, and
+  `selected` is update 0, i.e. the initial program.
+- **Smooth and hard loss.** See the `validation` entries with factor 1. At
+  update 20, the checkpoint used in the paper, the smooth loss is 42% higher
+  than the hard one. At update 30, the one selected in this study, it is 28%
+  higher.
+
+```bash
+uv run python -m examples.seams.space_fluid.temperatures \
+  --out generated/seams/comparison/temperatures.json
+```
+
 ### Check the RQ1 reference values
 
 The first checks concern the
