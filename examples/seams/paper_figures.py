@@ -13,7 +13,7 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from matplotlib.colors import to_rgba
+from matplotlib.colors import ListedColormap, to_rgba
 from matplotlib.patches import Rectangle
 from scipy.optimize import linear_sum_assignment
 from sklearn.metrics import adjusted_rand_score
@@ -28,7 +28,7 @@ from ..shared.metrics import (
 )
 from ..shared.plotting.common import LineCollection, plt, save_figure
 from ..shared.plotting.moving import _get_identity_colors
-from ..shared.plotting.style import INK, MUTED, apply_paper_style
+from ..shared.plotting.style import INK, apply_paper_style
 from .boids.devices import sync_async_rmse
 from .boids.dynamics import TEACHER
 from .boids.learning import (
@@ -45,15 +45,25 @@ from .boids.learning import (
 from .channel_adaptation import run_seed
 from .palette import (
     BLUE,
+    DASH_DOTTED,
+    DASHED,
+    DOTTED,
     EXTRA,
+    EXTRA_MARKERS,
     FAILED,
+    FAULT_STYLES,
     FAULTS,
     GNN32,
     GNN64,
     IDLE,
+    MUTED,
     ORANGE,
+    VIRIDIS_RANGE,
+    WEIGHT_STYLES,
     WEIGHTS,
+    ZONE_MARKERS,
     ZONES,
+    legible,
 )
 from .space_fluid import clusters
 from .space_fluid.config import ASYNC, protocol
@@ -66,11 +76,11 @@ STYLE = {  # role: (colour, linestyle, label)
     "diffield": (BLUE, "-", "DifField"),
     "initial": (MUTED, "--", "hand-tuned / initial"),
     "teacher": (INK, "-", "teacher"),
-    "gnn32": (GNN32, ":", "GNN32"),
-    "gnn64": (GNN64, "-.", "GNN64"),
+    "gnn32": (GNN32, DOTTED, "GNN32"),
+    "gnn64": (GNN64, DASH_DOTTED, "GNN64"),
     "frozen": (ORANGE, "--", "frozen plan (no adaptation)"),
-    "diffield_async": (BLUE, (0, (3, 1.2)), "DifField, async devices"),
-    "teacher_async": (INK, (0, (3, 1.2)), "teacher, async devices"),
+    "diffield_async": (BLUE, DASHED, "DifField, async devices"),
+    "teacher_async": (INK, DASHED, "teacher, async devices"),
 }
 BOIDS_ROLE = {"oracle": "teacher", "fixed": "initial", "parametric": "diffield",
               "gnn32": "gnn32", "gnn64": "gnn64"}  # fmt: skip
@@ -95,8 +105,16 @@ def style():
             "ps.fonttype": 42,
             "savefig.bbox": "tight",
             "savefig.pad_inches": 0.01,
+            "axes.edgecolor": MUTED,
+            "xtick.color": MUTED,
+            "ytick.color": MUTED,
         }
     )
+
+
+def viridis(count=256):
+    """Shades of viridis, without the pale end that fades on white."""
+    return plt.get_cmap("viridis")(np.linspace(*VIRIDIS_RANGE, count))
 
 
 def draw(ax, x, curves, role, *, fill=True, **kwargs):
@@ -211,13 +229,15 @@ def rq2_figure(channel, boids, scr_root, out, *, size=64, scenario="static", con
     # (b) Regions: permanent leader crash (sync vs async)
     ax = axes[1]
     x = np.arange(scr_async["parametric"].shape[1])
-    for method, colour, prefix in (("parametric", BLUE, "DifField"),
-                                   ("fixed-combined", MUTED, "initial")):
+    for method, colour, prefix, sync, async_ in (
+        ("parametric", BLUE, "DifField", "-", DASHED),
+        ("fixed-combined", MUTED, "initial", DASH_DOTTED, DOTTED),
+    ):
         mean_s, low_s, high_s = bootstrap_band(scr_sync[method])
-        ax.plot(x, mean_s, color=colour, linestyle="-", linewidth=1.0, label=f"{prefix}, sync")
+        ax.plot(x, mean_s, color=colour, linestyle=sync, linewidth=1.0, label=f"{prefix}, sync")
         ax.fill_between(x, low_s, high_s, color=colour, alpha=0.12, linewidth=0)
         mean_a, low_a, high_a = bootstrap_band(scr_async[method])
-        ax.plot(x, mean_a, color=colour, linestyle=(0, (3, 1.2)), linewidth=1.0,
+        ax.plot(x, mean_a, color=colour, linestyle=async_, linewidth=1.0,
                 label=f"{prefix}, async")
         ax.fill_between(x, low_a, high_a, color=colour, alpha=0.12, linewidth=0)
     rounds = len(x)
@@ -244,15 +264,15 @@ def rq2_figure(channel, boids, scr_root, out, *, size=64, scenario="static", con
     ax.axvspan(fault, restore, color=MUTED, alpha=0.11, linewidth=0)
     events(ax, {"fault": fault, "restored": restore}, top=0.98)
     fault_styles = (
-        ("node_stop", "paused devices", FAULTS[0]),
-        ("partition", "partition", FAULTS[1]),
-        ("link_loss", "link loss", FAULTS[2]),
+        ("node_stop", "paused devices", FAULTS[0], FAULT_STYLES[0]),
+        ("partition", "partition", FAULTS[1], FAULT_STYLES[1]),
+        ("link_loss", "link loss", FAULTS[2], FAULT_STYLES[2]),
     )
-    for key, label, colour in fault_styles:
+    for key, label, colour, linestyle in fault_styles:
         mean, low, high = bootstrap_band(transient[key]["parametric"])
-        ax.plot(x, mean, color=colour, linestyle="-", linewidth=1.0, label=label)
+        ax.plot(x, mean, color=colour, linestyle=linestyle, linewidth=1.0, label=label)
         ax.fill_between(x, low, high, color=colour, alpha=0.14, linewidth=0)
-    init_all = np.concatenate([transient[k]["fixed-combined"] for k, _, _ in fault_styles], axis=0)
+    init_all = np.concatenate([transient[k]["fixed-combined"] for k, *_ in fault_styles], axis=0)
     mean_init, _, _ = bootstrap_band(init_all)
     ax.plot(x, mean_init, color=MUTED, linestyle="--", linewidth=0.9, label="initial (mean)")
     ax.set(ylabel="clustering ARI", ylim=(0, 1.03), xlim=(0, x[-1]))
@@ -269,8 +289,8 @@ def rq2_figure(channel, boids, scr_root, out, *, size=64, scenario="static", con
     xb = np.arange(1, boids_rmse["diffield_sync"].shape[1] + 1)
     boids_series = (
         ("diffield", "DifField", BLUE, "-"),
-        ("gnn64", "GNN64", GNN64, "-"),
-        ("gnn32", "GNN32", GNN32, ":"),
+        ("gnn64", "GNN64", GNN64, DASH_DOTTED),
+        ("gnn32", "GNN32", GNN32, DOTTED),
     )
     for prefix, label, colour, ls in boids_series:
         delta = np.abs(boids_rmse[f"{prefix}_async"] - boids_rmse[f"{prefix}_sync"]) * 100.0
@@ -408,7 +428,7 @@ def boids_row(axes, boids, *, episode=0, seed=0, gnn="gnn64", zoom=200):
         for r in ("diffield", "gnn64", "gnn32")
     ] + [plt.Line2D([], [], color=MUTED, linestyle="--", label="untrained")]
     ax.legend(handles=loss_handles, loc="center right", bbox_to_anchor=(1.0, 0.44),
-              fontsize=FONT - 1.5, handlelength=1.35, handletextpad=0.35,
+              fontsize=FONT - 1.5, handlelength=2.0, handletextpad=0.35,
               labelspacing=0.18, frameon=False, borderaxespad=0.2)
     ax.set(ylabel="one-step MSE loss", yscale="log", xlim=(0, x[-1]), ylim=(1e-13, 30))
     ax.set_xlabel("update", labelpad=1.0)
@@ -419,10 +439,11 @@ def boids_row(axes, boids, *, episode=0, seed=0, gnn="gnn64", zoom=200):
     ax = axes[1]
     ratios = np.array([run["weights"] for run in weight_runs]) / np.array(TEACHER)
     updates = np.arange(ratios.shape[1])
-    for j, colour in enumerate(WEIGHTS):
+    for j, (colour, linestyle) in enumerate(zip(WEIGHTS, WEIGHT_STYLES, strict=True)):
         ax.fill_between(updates, ratios[:, :, j].min(0), ratios[:, :, j].max(0), color=colour,
                         alpha=0.25, linewidth=0)  # fmt: skip
-        ax.plot(updates, np.median(ratios[:, :, j], 0), color=colour, linewidth=0.9)
+        ax.plot(updates, np.median(ratios[:, :, j], 0), color=colour, linestyle=linestyle,
+                linewidth=1.0)
     ax.axhline(1, color=INK, linestyle="--", linewidth=0.8)
     ax.set(yscale="log", xlim=(0, zoom))
     ax.set_xlabel("update", labelpad=1.0)
@@ -430,17 +451,20 @@ def boids_row(axes, boids, *, episode=0, seed=0, gnn="gnn64", zoom=200):
     ax.set_xticks([0, 100, 200])
     ax.set_yticks([0.1, 0.3, 1, 3], ["0.1", "0.3", "1", "3"])
     weight_handles = [
-        plt.Line2D([], [], color=c, label=n)
-        for n, c in zip(("separation", "alignment", "cohesion"), WEIGHTS, strict=True)
+        plt.Line2D([], [], color=c, linestyle=s, label=n)
+        for n, c, s in zip(
+            ("separation", "alignment", "cohesion"), WEIGHTS, WEIGHT_STYLES, strict=True
+        )
     ] + [plt.Line2D([], [], color=INK, linestyle="--", label="teacher")]
-    ax.legend(handles=weight_handles, loc="lower right", fontsize=FONT - 1.5, handlelength=1.1,
+    ax.legend(handles=weight_handles, loc="lower right", fontsize=FONT - 1.5, handlelength=2.0,
               handletextpad=0.35, borderaxespad=0.2, labelspacing=0.18, frameon=False)
     ax.set_title(panel("b", "weights"), loc="left", pad=2)
 
     test = data["test"][episode]
     training = read_json(job_path(boids, "parametric", seed) / "training.json")
     history = {h["update"]: h["weights"] for h in training["history"]}
-    rounds, colours = len(test["target_pos"]), _get_identity_colors(len(test["positions"]))
+    rounds = len(test["target_pos"])
+    colours = legible(_get_identity_colors(len(test["positions"]))[:, :3])
     errors = {}
     stages = (("untrained", initial_weights(seed)),
               ("DifField", history[training["selected_update"]]))  # fmt: skip
@@ -483,28 +507,39 @@ def snapshot_axes(ax, title, box=(0.0, 1.0, 0.0, 1.0), margin=0.03):
         spine.set(visible=True, linewidth=0.5, color=MUTED)
 
 
-def region_colours(labels, truth):
-    """Each region takes the colour of the true zone it best overlaps; the others stay distinct."""
+def region_marks(labels, truth):
+    """Each region takes the colour and marker of the true zone it best overlaps; the others stay
+    distinct."""
     regions, inverse = np.unique(labels, return_inverse=True)
     overlap = np.array(
         [[np.sum((inverse == r) & (truth == z)) for z in range(len(ZONES))]
          for r in range(len(regions))]
     )  # fmt: skip
     rows, cols = linear_sum_assignment(-overlap)
-    colour = {r: ZONES[z] for r, z in zip(rows, cols, strict=True) if overlap[r, z] > 0}
-    rest = sorted(set(range(len(regions))) - set(colour), key=lambda r: -overlap[r].sum())
-    colour |= {r: EXTRA[k % len(EXTRA)] for k, r in enumerate(rest)}
-    return np.array([colour[r] for r in inverse])
+    marks = tuple(zip(ZONES, ZONE_MARKERS, strict=True))
+    extra = tuple(zip(EXTRA, EXTRA_MARKERS, strict=True))
+    mark = {r: marks[z] for r, z in zip(rows, cols, strict=True) if overlap[r, z] > 0}
+    rest = sorted(set(range(len(regions))) - set(mark), key=lambda r: -overlap[r].sum())
+    mark |= {r: extra[k % len(extra)] for k, r in enumerate(rest)}
+    return [(*mark[r], inverse == r) for r in range(len(regions))]
+
+
+def marked_scatter(ax, points, marks, *, heads=None):
+    """One scatter per region, as matplotlib draws one marker per call; leaders are outlined."""
+    for colour, marker, members in marks:
+        size = 0.8 if marker in "sD" else 1.15 if marker in "^vPp" else 1.0  # similar areas
+        ax.scatter(*points[members].T, color=colour, marker=marker, s=10 * size, linewidths=0)
+        if heads is not None:
+            ax.scatter(*points[members & heads].T, color=colour, marker=marker, s=27 * size,
+                       edgecolors=INK, linewidths=0.7, zorder=3)  # fmt: skip
 
 
 def regions_panel(ax, positions, labels, *, truth, elected, active, title):
-    """Regions coloured against the true zones; leaders black-edged, crashed devices crossed."""
-    colours, points = region_colours(labels[active], truth[active]), positions[active]
-    ax.scatter(*points.T, c=colours, s=9, linewidths=0)
-    heads = elected[active]
-    ax.scatter(*points[heads].T, c=colours[heads], s=24, edgecolors=INK, linewidths=0.6, zorder=3)
+    """Regions marked after the true zones; leaders black-edged, crashed devices crossed."""
+    marks = region_marks(labels[active], truth[active])
+    marked_scatter(ax, positions[active], marks, heads=elected[active])
     if not active.all():
-        ax.scatter(*positions[~active].T, marker="x", c=MUTED, s=10, linewidths=0.6)
+        ax.scatter(*positions[~active].T, marker="x", c=INK, s=11, linewidths=0.7)
     snapshot_axes(ax, title)
 
 
@@ -521,11 +556,13 @@ def scr_snapshot_panels(
     config = protocol(read_json(root / "manifest.json")["profile"])
     episode = clusters.cluster_episode(config, "test", index, moving=scenario == "moving")
     positions, truth = episode.positions.numpy(), clusters.truth_labels(episode)[-1]
-    axes[0].scatter(*positions.T, c=episode.observations[-1].numpy(), cmap="viridis", s=9,
+    axes[0].scatter(*positions.T, c=episode.observations[-1].numpy(),
+                    cmap=ListedColormap(viridis()), s=9,
                     linewidths=0)  # fmt: skip
     snapshot_axes(axes[0], panel(letters[0], "sensed field"))
     if zones:
-        axes[1].scatter(*positions.T, c=np.array(ZONES)[truth], s=9, linewidths=0)
+        marks = [(ZONES[z], ZONE_MARKERS[z], truth == z) for z in range(len(ZONES))]
+        marked_scatter(axes[1], positions, marks)
         snapshot_axes(axes[1], panel(letters[1], "true zones"))
     else:
         axes, letters = [axes[0], None, *axes[1:]], f"{letters[0]} {letters[1:]}"
@@ -663,7 +700,7 @@ def channel_snapshots(axes, channel):
         if failed.any():
             ax.add_patch(Rectangle((x0, y0), x1 - x0, y1 - y0, facecolor=FAILED, alpha=0.1,
                                    edgecolor=FAILED, linewidth=0.6))  # fmt: skip
-            ax.scatter(*positions[failed].T, marker="x", c=FAILED, s=3, linewidths=0.35, alpha=0.5)
+            ax.scatter(*positions[failed].T, marker="x", c=FAILED, s=3, linewidths=0.35, alpha=0.7)
         idle = ~channel_on & ~failed
         ax.scatter(*positions[idle].T, c=IDLE, s=1.2, linewidths=0)
         ax.scatter(*positions[channel_on].T, c=BLUE, s=3.5, linewidths=0)
@@ -857,10 +894,9 @@ def rq3_figure(root, out, *, degree=32):
     ax.set_title(panel("a", f"time, $k={degree}$"), loc="left")
     ax.legend(frameon=False, loc="upper left", handlelength=2.0)
     ax = axes[1]
-    shades = plt.get_cmap("viridis")(np.linspace(0.05, 0.85, len(degrees)))
-    for k, shade in zip(degrees, shades, strict=True):
-        ax.plot(nodes, [cpu[n, k] / gpu[n, k] for n in nodes], color=shade, marker="o",
-                markersize=2.2, label=f"$k={k}$")  # fmt: skip
+    for k, shade, marker in zip(degrees, viridis(len(degrees)), "os^Dv", strict=True):
+        ax.plot(nodes, [cpu[n, k] / gpu[n, k] for n in nodes], color=shade,
+                marker=marker, markersize=2.6, label=f"$k={k}$")  # fmt: skip
     ax.axhline(1, color=MUTED, linewidth=0.6, linestyle=":")
     ax.set(ylabel="GPU speedup", ylim=(0, None))
     ax.set_title(panel("b", "GPU speedup"), loc="left")

@@ -25,16 +25,19 @@ sys.path.insert(0, str(ROOT / "examples"))
 
 import matplotlib.patheffects as pe
 from channel.core import CHANNEL_THRESHOLD, build_snapshot_payloads, channel_body
+from matplotlib.colors import ListedColormap
 from matplotlib.patches import Rectangle
 from shared.plotting.common import plt
-from shared.plotting.style import FIG_WIDTH_1COL, INK, ORANGE
+from shared.plotting.style import FIG_WIDTH_1COL, INK
 
 from diffield.dsl import branch, field
 from diffield.sim import SimulationEngine, SnapshotRecorder, SpatialScenario
 from diffield.utils import get_device
 
+CHANNEL = "#b84a00"  # as VERMILLION and VIRIDIS_RANGE of seams/palette.py
+DISTANCES = ListedColormap(plt.get_cmap("viridis")(np.linspace(0.0, 0.59, 256)))
 DEVICE_GREY = "#c9c8c2"
-WALL_GREY = "#5f5e5a"
+WALL_GREY = "#33322f"
 SOURCE_AT = (0.06, 0.94)
 DEST_AT = (0.94, 0.06)
 # four vertical walls, alternately open at the bottom and at the top
@@ -140,7 +143,7 @@ def endpoints(ax, run, size):
 def scalar_panel(ax, run, key, letter, title, dot):
     values = run[key]
     finite = np.isfinite(values)
-    ax.scatter(*run["positions"][finite].T, c=values[finite], cmap="viridis",
+    ax.scatter(*run["positions"][finite].T, c=values[finite], cmap=DISTANCES,
                s=dot, linewidths=0, rasterized=True, zorder=2)
     frame(ax, letter, title)
     endpoints(ax, run, 65)
@@ -156,7 +159,7 @@ def channel_panel(ax, run, letter, title, dot):
                                    top - bottom, facecolor=WALL_GREY, edgecolor="none", zorder=1))
     ax.scatter(*run["positions"][free].T, c=DEVICE_GREY, s=dot, linewidths=0,
                rasterized=True, zorder=2)
-    ax.scatter(*run["positions"][on].T, c=ORANGE, s=dot * 1.5, linewidths=0,
+    ax.scatter(*run["positions"][on].T, c=CHANNEL, s=dot * 1.5, linewidths=0,
                rasterized=True, zorder=3)
     frame(ax, letter, title)
     endpoints(ax, run, 65)
