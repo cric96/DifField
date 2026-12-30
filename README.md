@@ -6,7 +6,6 @@
 
 Differentiable field programming for self-organising systems, on PyTorch.
 
-[![CI](https://github.com/cric96/differentiable-field-calculus/actions/workflows/ci.yml/badge.svg)](https://github.com/cric96/differentiable-field-calculus/actions/workflows/ci.yml)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776ab?logo=python&logoColor=white)](pyproject.toml)
 [![PyTorch Geometric](https://img.shields.io/badge/PyTorch%20Geometric-2.6%2B-3c2179)](https://pyg.org)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
