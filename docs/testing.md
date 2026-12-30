@@ -1,7 +1,7 @@
 # Tests
 
-How the test suite of DifField is organised. The rules for writing tests (test-driven,
-one behaviour per test, names and layout) are in [CLAUDE.md](../CLAUDE.md).
+How the test suite of DifField is organised. Tests are written before the code they
+check, with one behaviour per test, named after it.
 
 ## General Organization
 

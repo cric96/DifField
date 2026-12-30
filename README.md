@@ -128,7 +128,6 @@ uv run pyright
 uvx pre-commit install     # run them before each commit
 ```
 
-The rules of the project (test-driven development, Conventional Commits, the Python
-style) are in [CLAUDE.md](CLAUDE.md), and the tests are described in
-[docs/testing.md](docs/testing.md). The figures are drawn by `docs/assets/diagrams.py`
+The project follows test-driven development, Conventional Commits and the Google
+Python style, and the tests are described in [docs/testing.md](docs/testing.md). The figures are drawn by `docs/assets/diagrams.py`
 and the animations rendered by `docs/assets/animations.py`.
